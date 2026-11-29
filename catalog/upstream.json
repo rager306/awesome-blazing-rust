@@ -108,7 +108,7 @@
   {"repo": "succinctlabs/flock", "tag": "(no-tags)"},
   {"repo": "surrealdb/surrealkv", "tag": "v1.4.0"},
   {"repo": "timescale/pgvectorscale", "tag": "0.9.1"},
-  {"repo": "tkaitchuck/aHash", "tag": "v0.8.14"},
+  {"repo": "tkaitchuck/aHash", "tag": "v0.8.15"},
   {"repo": "tokio-rs/axum", "tag": "axum-v0.8.9"},
   {"repo": "tokio-rs/io-uring", "tag": "v0.7.16"},
   {"repo": "tokio-rs/tokio", "tag": "tokio-1.54.1"},
