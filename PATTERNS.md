@@ -39,7 +39,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `embedded` | cozo, SurrealKV, canopydb, cesiumdb, mace |  |
 | `embedded-first` | slint |  |
 | `epoch-reclamation` | crossbeam |  |
-| `extensible` | datafusion, vortex |  |
+| `extensible` | datafusion, vortex, rise-rs |  |
 | `feature-gated-safety` | lz4_flex |  |
 | [`findings-as-verdicts`](decisions/002-findings-as-verdicts.md) | uringscope, uringscope SKILL.md |  |
 | `finite-fields` | arkworks, flock |  |
@@ -58,7 +58,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `inline-keys` | bbtree |  |
 | `inline-storage` | smallvec |  |
 | `invariants-as-tests` | nachalnik |  |
-| `inverted-index` | tantivy, fast-grep-rust |  |
+| `inverted-index` | tantivy, fast-grep-rust, rise-rs |  |
 | `io-driver` | tokio |  |
 | `io-uring` | glommio, monoio, io-uring, statico, plumbrs, apache/iggy, radixox, spargio |  |
 | `jit` | wasmtime, blaze |  |
@@ -106,7 +106,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `storage-backend-flag` | oxigraph |  |
 | `stringview` | apache-arrow-rs, datafusion |  |
 | `structural-sharing` | im |  |
-| `succinct` | sux |  |
+| `succinct` | sux, rise-rs |  |
 | `table-driven` | crc32fast |  |
 | `tape-representation` | simd-json |  |
 | `thread-per-core` | glommio, monoio, statico, orion, apache/iggy, radixox |  |

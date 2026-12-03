@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "rise-rs",
+      "url": "https://github.com/AngeloSav/rise-rs",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "Rust inverted-index library covering the full search stack: Elias-Fano/PEF/StreamVByte/interpolative compression plus WAND, MaxScore and Block-Max top-k queries behind a trait-based API",
+      "blazing": "up to 2× faster than PISA on variable-block Block-Max MaxScore and faster than both PISA and DS2I on Block-Max WAND; DS2I still wins plain WAND/MaxScore/Ranked-OR ([CIKM 2026 paper](https://arxiv.org/html/2606.07187v1); ClueWeb09 + CCNews, in-RAM single-threaded, hardware stated).",
+      "arch": ["inverted-index", "succinct", "extensible"]
     }
   ]
 }
