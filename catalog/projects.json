@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "caps-sa",
+      "url": "https://github.com/COMBINE-lab/caps-sa",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "pure-Rust port of CaPS-SA (Khan et al., WABI 2023), a parallel sample-sort suffix-array constructor generic over symbol/index types, with a disk-spilling external-memory path that streams the sorted array out so genome-scale inputs never sit fully in RAM; LCP compares run through SIMD dispatched once per build (AVX-512BW hybrid → AVX2 → NEON → scalar)",
+      "blazing": "reproducible head-to-head against the upstream C++ CaPS-SA (jamshed/CaPS-SA, develop) on a 64-core AVX2 node, `/usr/bin/time` wall + peak RSS, median of 3 warm runs: yeast 12 MB 0.93 s vs 2.10 s at 4 threads in-memory (2.3x, 204 vs 747 MB RSS), GRCh38 human genome 3.10 GB in 10.14 min vs 10.93 min at 32 threads ext-mem (7% faster, 4.98 vs 6.46 GB); the one losing configuration (random DNA 100 MB, 4-thread in-memory) is disclosed, and the production ruSTAR-shaped run builds 6.56 billion symbols in 172.95 s at 8.75 GiB ([method and tables](https://github.com/COMBINE-lab/caps-sa/blob/main/bench/README.md)).",
+      "arch": ["pure-rust-port", "simd", "data-parallel", "memory-bounded-streaming"]
     }
   ]
 }
