@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "kura",
+      "url": "https://github.com/tamnd/kura",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "embedded Rust storage engine for search and retrieval: FastLanes-style bit-packed posting lists, roaring bitmaps, 8-bit quantised vectors and BM25 with block-max WAND behind one segment format, linkable from any language via a C ABI",
+      "blazing": "18,753 q/s at 13 workers vs tantivy 14,938 and 415 ms vs 1.7 s to update 5,000 docs; indexing is a tie at 6.9 s vs 7.0 s on the author's 82,789-doc / 464 MB corpus on one MacBook Air, with methodology and per-phase load-average caveats published in [kura-bench](https://github.com/tamnd/kura-bench).",
+      "arch": ["inverted-index", "bitmap-index", "quantization"]
     }
   ]
 }
