@@ -121,7 +121,7 @@
   {"repo": "wapplewhite4/fastdedup", "tag": "(no-tags)"},
   {"repo": "winnow-rs/winnow", "tag": "v1.0.5"},
   {"repo": "xacrimon/dashmap", "tag": "v6.2.2"},
-  {"repo": "ybouane/flashraw", "tag": "v0.6.0"},
+  {"repo": "ybouane/flashraw", "tag": "v0.7.0"},
   {"repo": "yesint/molar", "tag": "v2.4.3"},
   {"repo": "zed-industries/zed", "tag": "v1.31.0"},
   {"repo": "zspacelabs/wordchipper", "tag": "wordchipper-wasm-v0.9.1"}
