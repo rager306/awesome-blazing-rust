@@ -60,7 +60,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `invariants-as-tests` | nachalnik |  |
 | `inverted-index` | tantivy, fast-grep-rust |  |
 | `io-driver` | tokio |  |
-| `io-uring` | glommio, monoio, io-uring, statico, plumbrs, apache/iggy, radixox, spargio |  |
+| `io-uring` | glommio, monoio, io-uring, statico, plumbrs, apache/iggy, radixox, spargio, ferro-http |  |
 | `jit` | wasmtime, blaze |  |
 | `join-split` | rayon |  |
 | `kernel-fusion` | burn, NumKong |  |
@@ -110,7 +110,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `table-driven` | crc32fast |  |
 | `tape-representation` | simd-json |  |
 | `thread-per-core` | glommio, monoio, statico, orion, apache/iggy, radixox |  |
-| `tls-13` | quinn |  |
+| `tls-13` | quinn, ferro-http |  |
 | `typed-effects` | crux |  |
 | `typed-parse-direct` | sonic-rs |  |
 | `typegen` | crux |  |
