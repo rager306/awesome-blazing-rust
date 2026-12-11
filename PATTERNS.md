@@ -10,7 +10,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `async-native` | quinn, hyper, ntex, plumbrs, orion, redistill |  |
 | `automata-compilation` | regex, aho-corasick, alyze, wordchipper |  |
 | `backend-trait` | candle, burn |  |
-| `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill |  |
+| `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill, giong |  |
 | `bitmap-index` | roaring-rs, fast-grep-rust |  |
 | `branchless` | memchr, foldhash |  |
 | `broad-phase-narrow-phase` | rapier |  |
@@ -60,7 +60,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `invariants-as-tests` | nachalnik |  |
 | `inverted-index` | tantivy, fast-grep-rust |  |
 | `io-driver` | tokio |  |
-| `io-uring` | glommio, monoio, io-uring, statico, plumbrs, apache/iggy, radixox, spargio |  |
+| `io-uring` | glommio, monoio, io-uring, statico, plumbrs, apache/iggy, radixox, spargio, giong |  |
 | `jit` | wasmtime, blaze |  |
 | `join-split` | rayon |  |
 | `kernel-fusion` | burn, NumKong |  |
@@ -109,7 +109,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `succinct` | sux |  |
 | `table-driven` | crc32fast |  |
 | `tape-representation` | simd-json |  |
-| `thread-per-core` | glommio, monoio, statico, orion, apache/iggy, radixox |  |
+| `thread-per-core` | glommio, monoio, statico, orion, apache/iggy, radixox, giong |  |
 | `tls-13` | quinn |  |
 | `typed-effects` | crux |  |
 | `typed-parse-direct` | sonic-rs |  |
