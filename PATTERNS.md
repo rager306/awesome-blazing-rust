@@ -42,7 +42,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `extensible` | datafusion, vortex |  |
 | `feature-gated-safety` | lz4_flex |  |
 | [`findings-as-verdicts`](decisions/002-findings-as-verdicts.md) | uringscope, uringscope SKILL.md |  |
-| `finite-fields` | arkworks, flock |  |
+| `finite-fields` | arkworks, flock, zkmcu |  |
 | `finite-state-transducer` | fst |  |
 | `generic-graph` | petgraph, graphrs, sparx |  |
 | `generic-vertices` | pathfinding |  |
@@ -74,14 +74,14 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `miri-in-ci` | miri |  |
 | `multi-core-hash` | blake3 |  |
 | `no-python` | candle |  |
-| `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango |  |
+| `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango, zkmcu |  |
 | `object-storage` | SlateDB |  |
 | `own-renderer` | zed |  |
 | `parallel-algos` | rustworkx, graphrs, sparx |  |
 | `partitioned` | fjall |  |
 | `perf-integration` | cargo-flamegraph |  |
 | `pgo` | cargo-pgo |  |
-| `poseidon2-gf2` | paramo1d |  |
+| `poseidon2-gf2` | paramo1d, zkmcu |  |
 | `prefilter` | regex |  |
 | `prefix-keys` | bbtree, radixox |  |
 | [`proof-carrying-performance`](decisions/003-proof-carrying-performance.md) | verus |  |
