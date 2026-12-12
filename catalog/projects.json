@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "fast-telemetry",
+      "url": "https://github.com/eden-dev-inc/fast-telemetry",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "Rust metrics crate (counters, gauges, histograms, distributions, spans, derive macros, Prometheus/DogStatsD/OTLP/ClickHouse exporters) whose hot-path writes go to cache-line-padded per-thread shards that are aggregated only at export time",
+      "blazing": "histogram record 6.0 ns vs 32 ns (5.3x), 16-label counter 3.8 ns vs 83 ns (22x), 8-thread histogram contention 355 us vs 14,438 us (40.7x), 8-thread counter 3.7x against the OpenTelemetry SDK 0.31; Criterion microbenchmarks, Linux aarch64 20 cores, dated 2026-04-01, reproducible via `cargo bench -p fast-telemetry --features otlp --bench fast_vs_otel` ([methodology](https://github.com/eden-dev-inc/fast-telemetry/blob/main/crates/fast-telemetry/bench/BENCHMARK_REPORT.md)) - and it reports the case where it loses, label-lookup series at 0.48x.",
+      "arch": ["sharding", "cache-conscious-layout", "batching"]
     }
   ]
 }
