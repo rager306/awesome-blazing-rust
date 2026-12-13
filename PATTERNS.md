@@ -16,7 +16,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `broad-phase-narrow-phase` | rapier |  |
 | `btf-probe` | uringscope |  |
 | `bulk-loading` | rstar |  |
-| `c-binding` | zstd-safe, lionturtle, NumKong, ForkUnion |  |
+| `c-binding` | zstd-safe, lionturtle, NumKong, ForkUnion, ulmdb |  |
 | `cache-conscious-layout` | hashbrown, taffy, eg-strider, sparx, radixox, rust-tango, ForkUnion |  |
 | `classical-algorithms` | num-bigint, rust-bio |  |
 | `code-layout` | cargo-pgo |  |
@@ -36,7 +36,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `density-dependent` | roaring-rs |  |
 | `dst-in-ci` | shuttle |  |
 | `elm-architecture` | crux |  |
-| `embedded` | cozo, SurrealKV, canopydb, cesiumdb, mace |  |
+| `embedded` | cozo, SurrealKV, canopydb, cesiumdb, mace, ulmdb |  |
 | `embedded-first` | slint |  |
 | `epoch-reclamation` | crossbeam |  |
 | `extensible` | datafusion, vortex |  |
@@ -103,7 +103,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `sparql-engine` | oxigraph |  |
 | `speculative-parallel-decode` | flashraw |  |
 | `statistical-rigor` | hyperfine, criterion, solar |  |
-| `storage-backend-flag` | oxigraph |  |
+| `storage-backend-flag` | oxigraph, ulmdb |  |
 | `stringview` | apache-arrow-rs, datafusion |  |
 | `structural-sharing` | im |  |
 | `succinct` | sux |  |
