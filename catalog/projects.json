@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "mmdr",
+      "url": "https://github.com/1jehuang/mermaid-rs-renderer",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "pure-Rust Mermaid diagram renderer (CLI and library, 23 diagram types to SVG/PNG) that drops the headless-Chromium pipeline mermaid-cli needs",
+      "blazing": "flowchart 4.49 ms vs 1,971 ms (439x) against mermaid-cli 11.4.2 via Puppeteer/Chromium on Intel Core Ultra 7 265V, Linux 6.18.7 (2026-02-02); warm font cache 536-919x, `--fastText` up to 2,069x, Criterion-measured library times 0.07-2.51 ms, and the same tables bound the claim at 48x on 200-node diagrams ([Performance section](https://github.com/1jehuang/mermaid-rs-renderer#performance)).",
+      "arch": ["pure-rust-port", "own-renderer", "statistical-rigor"]
     }
   ]
 }
