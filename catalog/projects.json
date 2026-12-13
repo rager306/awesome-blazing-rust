@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "WeDB",
+      "url": "https://github.com/webc-site/wedb",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "Rust rewrite of Microsoft Garnet: a Redis-compatible cache-store (standalone and clustered) whose HybridLog and lock-free B+Tree engines run on the compio io_uring runtime",
+      "blazing": "[author-run tables](https://webc-site.github.io/wedb/) on a 4-core Neoverse-N2: 2.78M random reads/s vs rocksdb 210K and fjall 173K (10.4M/s at 32 threads vs rocksdb 800K), bulk load 933K keys/s vs rocksdb 146K, nosync writes 2.81M txn/s vs rocksdb 188K; README notes the competitor columns ran on a slightly differently sized machine.",
+      "arch": ["io-uring", "lock-free", "pure-rust-port"]
     }
   ]
 }
