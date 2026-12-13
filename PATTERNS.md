@@ -9,7 +9,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `arrangement-indexing` | differential-dataflow |  |
 | `async-native` | quinn, hyper, ntex, plumbrs, orion, redistill |  |
 | `automata-compilation` | regex, aho-corasick, alyze, wordchipper |  |
-| `backend-trait` | candle, burn |  |
+| `backend-trait` | candle, burn, snarkrs |  |
 | `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill |  |
 | `bitmap-index` | roaring-rs, fast-grep-rust |  |
 | `branchless` | memchr, foldhash |  |
@@ -42,7 +42,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `extensible` | datafusion, vortex |  |
 | `feature-gated-safety` | lz4_flex |  |
 | [`findings-as-verdicts`](decisions/002-findings-as-verdicts.md) | uringscope, uringscope SKILL.md |  |
-| `finite-fields` | arkworks, flock |  |
+| `finite-fields` | arkworks, flock, snarkrs |  |
 | `finite-state-transducer` | fst |  |
 | `generic-graph` | petgraph, graphrs, sparx |  |
 | `generic-vertices` | pathfinding |  |
@@ -94,7 +94,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `read-optimized` | papaya |  |
 | `recursive-proofs` | paramo1d, flock |  |
 | `relative-pointers` | rkyv |  |
-| `runtime-dispatch` | faer, pulp, NumKong |  |
+| `runtime-dispatch` | faer, pulp, NumKong, snarkrs |  |
 | `sandboxing` | wasmtime, nachalnik |  |
 | `sharding` | dashmap, glommio, apache/iggy, spargio, emdb, redistill |  |
 | `shuttle-in-ci` | bbtree |  |
