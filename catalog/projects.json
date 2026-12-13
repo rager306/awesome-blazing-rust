@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "yolowzstd",
+      "url": "https://github.com/YOLOW92/yolowzstd",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "zero-dependency pure-Rust Zstandard (RFC 8878) codec (std only, no C toolchain) with runtime AVX2/BMI2 feature detection and a built-in persistent thread pool for multi-frame parallel encode/decode",
+      "blazing": "author benchmark on the 211.9 MB Silesia corpus (Intel i7-10700, rustc 1.99.0, fat LTO, competitor versions locked in Cargo.lock, raw outputs in-tree): multi-core L3 encode 1,069 MB/s vs C libzstd 1.5.7 at 394 MB/s with both on 8 threads (2.7x, ratio 3.10x vs 3.20x), parallel multi-frame decode 5.48-6.78 GB/s vs 1.10-1.27 GB/s for C decoding the same stream on one thread, and 18.3 GB/s on 64 B payload decode (7.7x vs C); honest-tradeoffs section concedes single-core decode reaches only 82-88% of C, which stays ahead on 1 KiB-64 KiB payloads ([methodology and raw per-file results](https://github.com/YOLOW92/yolowzstd/blob/main/benchmarks/README.md)).",
+      "arch": ["simd", "runtime-dispatch", "data-parallel", "pure-rust-port"]
     }
   ]
 }
