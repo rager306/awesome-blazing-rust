@@ -7,13 +7,13 @@
   {"repo": "BurntSushi/memchr", "tag": "2.8.4"},
   {"repo": "BurntSushi/ripgrep", "tag": "16.0.0"},
   {"repo": "DataDog/glommio", "tag": "v0.7.0"},
-  {"repo": "DioxusLabs/taffy", "tag": "v0.16.1"},
+  {"repo": "DioxusLabs/taffy", "tag": "v0.17.0"},
   {"repo": "DoumanAsh/xxhash-rust", "tag": "(no-tags)"},
   {"repo": "GitoxideLabs/gitoxide", "tag": "v0.62.0"},
   {"repo": "JackDanger/gzippy", "tag": "v1.1.0"},
   {"repo": "JoshuaBOUCHAT/radixox", "tag": "v0.7.1"},
   {"repo": "Kobzol/cargo-pgo", "tag": "v0.3.0"},
-  {"repo": "M-Compressors/mzstd", "tag": "v0.2.17"},
+  {"repo": "M-Compressors/mzstd", "tag": "v0.2.18"},
   {"repo": "Qiskit/rustworkx", "tag": "0.18.1"},
   {"repo": "RoaringBitmap/roaring-rs", "tag": "v0.12.0"},
   {"repo": "ShayanAbbas1/dbdelve", "tag": "v0.8.2"},
@@ -123,6 +123,6 @@
   {"repo": "xacrimon/dashmap", "tag": "v6.2.2"},
   {"repo": "ybouane/flashraw", "tag": "v0.7.0"},
   {"repo": "yesint/molar", "tag": "v2.5.2"},
-  {"repo": "zed-industries/zed", "tag": "v1.32.0"},
+  {"repo": "zed-industries/zed", "tag": "v1.33.0"},
   {"repo": "zspacelabs/wordchipper", "tag": "wordchipper-wasm-v0.9.1"}
 ]
