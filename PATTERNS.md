@@ -16,11 +16,11 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `broad-phase-narrow-phase` | rapier |  |
 | `btf-probe` | uringscope |  |
 | `bulk-loading` | rstar |  |
-| `c-binding` | zstd-safe, lionturtle, NumKong, ForkUnion |  |
+| `c-binding` | zstd-safe, lionturtle, NumKong, ForkUnion, ArrowMetal |  |
 | `cache-conscious-layout` | hashbrown, taffy, eg-strider, sparx, radixox, rust-tango, ForkUnion |  |
 | `classical-algorithms` | num-bigint, rust-bio |  |
 | `code-layout` | cargo-pgo |  |
-| `columnar` | tantivy, polars, apache-arrow-rs, datafusion, fastdedup, vortex |  |
+| `columnar` | tantivy, polars, apache-arrow-rs, datafusion, fastdedup, vortex, ArrowMetal |  |
 | `columnar-layout-optional` | ndarray |  |
 | `combinators` | winnow, ntex |  |
 | `compact-index` | indexmap |  |
@@ -89,7 +89,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `python-bridge` | rustworkx, molar |  |
 | `quality-vs-speed` | qdrant, foldhash, pgvectorscale |  |
 | `quantization` | qdrant, pgvectorscale |  |
-| `query-optimization` | polars, datafusion |  |
+| `query-optimization` | polars, datafusion, ArrowMetal |  |
 | `rank-select` | sux |  |
 | `read-optimized` | papaya |  |
 | `recursive-proofs` | paramo1d, flock |  |
