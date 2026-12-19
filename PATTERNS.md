@@ -74,7 +74,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `miri-in-ci` | miri |  |
 | `multi-core-hash` | blake3 |  |
 | `no-python` | candle |  |
-| `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango |  |
+| `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango, faster-base58 |  |
 | `object-storage` | SlateDB |  |
 | `own-renderer` | zed |  |
 | `parallel-algos` | rustworkx, graphrs, sparx |  |
@@ -94,7 +94,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `read-optimized` | papaya |  |
 | `recursive-proofs` | paramo1d, flock |  |
 | `relative-pointers` | rkyv |  |
-| `runtime-dispatch` | faer, pulp, NumKong |  |
+| `runtime-dispatch` | faer, pulp, NumKong, faster-base58 |  |
 | `sandboxing` | wasmtime, nachalnik |  |
 | `sharding` | dashmap, glommio, apache/iggy, spargio, emdb, redistill |  |
 | `shuttle-in-ci` | bbtree |  |
@@ -107,7 +107,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `stringview` | apache-arrow-rs, datafusion |  |
 | `structural-sharing` | im |  |
 | `succinct` | sux |  |
-| `table-driven` | crc32fast |  |
+| `table-driven` | crc32fast, faster-base58 |  |
 | `tape-representation` | simd-json |  |
 | `thread-per-core` | glommio, monoio, statico, orion, apache/iggy, radixox |  |
 | `tls-13` | quinn |  |
