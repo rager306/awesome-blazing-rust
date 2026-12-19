@@ -30,7 +30,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `const-generics` | nalgebra |  |
 | `copy-on-write` | redb |  |
 | [`cost-model-driven`](decisions/001-cost-model-driven.md) | bbtree |  |
-| `data-parallel` | differential-dataflow, flashraw, gitoxide, oxc, mzstd, molar, wordchipper, gzippy, flock, ForkUnion |  |
+| `data-parallel` | differential-dataflow, flashraw, gitoxide, oxc, mzstd, molar, wordchipper, gzippy, flock, ForkUnion, statesync-gkr |  |
 | `datalog` | cozo |  |
 | `declarative-dsl` | slint |  |
 | `density-dependent` | roaring-rs |  |
@@ -42,7 +42,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `extensible` | datafusion, vortex |  |
 | `feature-gated-safety` | lz4_flex |  |
 | [`findings-as-verdicts`](decisions/002-findings-as-verdicts.md) | uringscope, uringscope SKILL.md |  |
-| `finite-fields` | arkworks, flock |  |
+| `finite-fields` | arkworks, flock, statesync-gkr |  |
 | `finite-state-transducer` | fst |  |
 | `generic-graph` | petgraph, graphrs, sparx |  |
 | `generic-vertices` | pathfinding |  |
@@ -70,7 +70,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `lsm` | fjall, SlateDB, SurrealKV, cesiumdb |  |
 | `lsm-plus-btree` | sled, mace |  |
 | [`memory-bounded-streaming`](decisions/004-memory-bounded-streaming.md) | paramo1d |  |
-| `merkle-tree` | blake3 |  |
+| `merkle-tree` | blake3, statesync-gkr |  |
 | `miri-in-ci` | miri |  |
 | `multi-core-hash` | blake3 |  |
 | `no-python` | candle |  |
@@ -92,7 +92,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `query-optimization` | polars, datafusion |  |
 | `rank-select` | sux |  |
 | `read-optimized` | papaya |  |
-| `recursive-proofs` | paramo1d, flock |  |
+| `recursive-proofs` | paramo1d, flock, statesync-gkr |  |
 | `relative-pointers` | rkyv |  |
 | `runtime-dispatch` | faer, pulp, NumKong |  |
 | `sandboxing` | wasmtime, nachalnik |  |
