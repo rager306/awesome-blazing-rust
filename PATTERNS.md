@@ -42,7 +42,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `extensible` | datafusion, vortex |  |
 | `feature-gated-safety` | lz4_flex |  |
 | [`findings-as-verdicts`](decisions/002-findings-as-verdicts.md) | uringscope, uringscope SKILL.md |  |
-| `finite-fields` | arkworks, flock |  |
+| `finite-fields` | arkworks, flock, Spartan |  |
 | `finite-state-transducer` | fst |  |
 | `generic-graph` | petgraph, graphrs, sparx |  |
 | `generic-vertices` | pathfinding |  |
