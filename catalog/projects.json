@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "clostera",
+      "url": "https://github.com/BaseModelAI/clostera",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "Rust-core k-means clustering library for 100M-1B vector datasets with a thin Python/NumPy interface, CPU-only on one machine",
+      "blazing": "committed benchmark JSON plus a summary CSV on one AMD EPYC 9575F with both sides capped to the same 64 cores: `auto` beat the fastest FAISS CPU row in 106/115 completed cells at 13.4x median speedup while staying within 2.5% of best FAISS quality in 115/115, and took the quality-speed winner 131/137 vs FAISS 6/137 ([summary CSV](https://raw.githubusercontent.com/BaseModelAI/clostera/main/benchmarks/results/readme_auto_vs_quality_summary_20260504.csv), [README](https://github.com/BaseModelAI/clostera#clostera-vs-faiss)).",
+      "arch": ["simd", "quantization", "python-bridge", "quality-vs-speed"]
     }
   ]
 }
