@@ -5,23 +5,23 @@
     "sources": ["crates.io", "hn.algolia.com", "rustsec/advisory-db", "api.github.com via gh"],
     "sources_note": "triage via subq.ai decisions",
     "flag_vocabulary": ["security", "unmaintained", "contested", "hype-suspect", "astroturf-suspected", "stale-claim"],
-    "generated_at": "2026-12-14T00:00:00Z",
+    "generated_at": "2026-12-21T00:00:00Z",
     "repos": 126
   },
   "repos": [
     {
       "repo": "01mf02/jaq",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T20:37:28Z",
-        "stars": 3876,
+        "pushed_at": "2026-12-18T09:48:28Z",
+        "stars": 3882,
         "license": "MIT"
       },
       "crate": {
         "name": "jaq",
-        "downloads": 128423,
-        "recent_downloads": 6367,
+        "downloads": 129003,
+        "recent_downloads": 6632,
         "versions": 38,
         "yanked": 0,
         "updated_at": "2026-11-19T09:13:31.777489Z"
@@ -30,7 +30,7 @@
         "stories": 16,
         "comments": 88,
         "stars_per_day": 1.8,
-        "download_share": 0.050
+        "download_share": 0.051
       },
       "advisories": [],
       "disputes": [
@@ -50,7 +50,7 @@
     },
     {
       "repo": "0xfinetuned/rust-tango",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-04-16T13:10:47Z",
@@ -60,7 +60,7 @@
       "crate": {
         "name": "rust-tango",
         "downloads": 66,
-        "recent_downloads": 5,
+        "recent_downloads": 4,
         "versions": 3,
         "yanked": 0,
         "updated_at": "2026-01-29T23:48:31.947408Z"
@@ -69,7 +69,7 @@
         "stories": 1,
         "comments": 0,
         "stars_per_day": 0.0,
-        "download_share": 0.076
+        "download_share": 0.061
       },
       "advisories": [],
       "disputes": [],
@@ -77,26 +77,26 @@
     },
     {
       "repo": "BLAKE3-team/BLAKE3",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-01T00:22:24Z",
-        "stars": 6576,
+        "stars": 6583,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "blake3",
-        "downloads": 260491343,
-        "recent_downloads": 78610864,
+        "downloads": 269005520,
+        "recent_downloads": 82819598,
         "versions": 48,
         "yanked": 0,
         "updated_at": "2026-12-01T00:24:00.018627Z"
       },
       "attention": {
         "stories": 56,
-        "comments": 517,
+        "comments": 520,
         "stars_per_day": 2.5,
-        "download_share": 0.302
+        "download_share": 0.308
       },
       "advisories": [],
       "disputes": [],
@@ -108,17 +108,17 @@
     },
     {
       "repo": "BurntSushi/aho-corasick",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-08-10T12:06:53Z",
-        "stars": 1319,
+        "stars": 1324,
         "license": "Unlicense"
       },
       "crate": {
         "name": "aho-corasick",
-        "downloads": 1557258356,
-        "recent_downloads": 420219206,
+        "downloads": 1597798449,
+        "recent_downloads": 438399502,
         "versions": 63,
         "yanked": 0,
         "updated_at": "2026-08-03T11:44:11.111398Z"
@@ -127,7 +127,7 @@
         "stories": 15,
         "comments": 190,
         "stars_per_day": 0.3,
-        "download_share": 0.270
+        "download_share": 0.274
       },
       "advisories": [],
       "disputes": [],
@@ -135,17 +135,17 @@
     },
     {
       "repo": "BurntSushi/fst",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2024-09-25T20:46:04Z",
-        "stars": 2132,
+        "stars": 2133,
         "license": "Unlicense"
       },
       "crate": {
         "name": "fst",
-        "downloads": 38031015,
-        "recent_downloads": 10534737,
+        "downloads": 39127347,
+        "recent_downloads": 10905312,
         "versions": 54,
         "yanked": 0,
         "updated_at": "2021-06-06T11:00:31.172403Z"
@@ -154,7 +154,7 @@
         "stories": 45,
         "comments": 428,
         "stars_per_day": 0.5,
-        "download_share": 0.277
+        "download_share": 0.279
       },
       "advisories": [],
       "disputes": [],
@@ -162,17 +162,17 @@
     },
     {
       "repo": "BurntSushi/memchr",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-06T02:05:58Z",
-        "stars": 1619,
+        "stars": 1626,
         "license": "Unlicense"
       },
       "crate": {
         "name": "memchr",
-        "downloads": 1972918394,
-        "recent_downloads": 562227330,
+        "downloads": 2030028256,
+        "recent_downloads": 587978554,
         "versions": 48,
         "yanked": 0,
         "updated_at": "2026-12-06T02:05:54.642915Z"
@@ -181,7 +181,7 @@
         "stories": 11,
         "comments": 181,
         "stars_per_day": 0.4,
-        "download_share": 0.285
+        "download_share": 0.290
       },
       "advisories": [],
       "disputes": [],
@@ -189,26 +189,26 @@
     },
     {
       "repo": "BurntSushi/ripgrep",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-24T14:57:01Z",
-        "stars": 70983,
+        "stars": 71210,
         "license": "Unlicense"
       },
       "crate": {
         "name": "ripgrep",
-        "downloads": 1719701,
-        "recent_downloads": 150912,
+        "downloads": 1731201,
+        "recent_downloads": 155672,
         "versions": 60,
         "yanked": 0,
         "updated_at": "2026-11-22T23:02:08.647074Z"
       },
       "attention": {
         "stories": 155,
-        "comments": 3400,
+        "comments": 3401,
         "stars_per_day": 18.1,
-        "download_share": 0.088
+        "download_share": 0.090
       },
       "advisories": [],
       "disputes": [
@@ -228,17 +228,17 @@
     },
     {
       "repo": "DataDog/glommio",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-08-31T08:00:20Z",
-        "stars": 3679,
+        "stars": 3681,
         "license": "NOASSERTION"
       },
       "crate": {
         "name": "glommio",
-        "downloads": 186769,
-        "recent_downloads": 22630,
+        "downloads": 188409,
+        "recent_downloads": 22118,
         "versions": 11,
         "yanked": 0,
         "updated_at": "2024-03-25T20:49:41.570451Z"
@@ -247,7 +247,7 @@
         "stories": 7,
         "comments": 82,
         "stars_per_day": 1.6,
-        "download_share": 0.121
+        "download_share": 0.117
       },
       "advisories": [],
       "disputes": [],
@@ -255,26 +255,26 @@
     },
     {
       "repo": "DioxusLabs/taffy",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T23:21:47Z",
-        "stars": 3877,
+        "pushed_at": "2026-12-19T01:46:56Z",
+        "stars": 3892,
         "license": "MIT"
       },
       "crate": {
         "name": "taffy",
-        "downloads": 25990307,
-        "recent_downloads": 12732369,
-        "versions": 67,
+        "downloads": 27558112,
+        "recent_downloads": 13692574,
+        "versions": 68,
         "yanked": 0,
-        "updated_at": "2026-11-30T12:39:10.168667Z"
+        "updated_at": "2026-12-16T18:30:12.569751Z"
       },
       "attention": {
         "stories": 22,
-        "comments": 155,
+        "comments": 157,
         "stars_per_day": 2.1,
-        "download_share": 0.490
+        "download_share": 0.497
       },
       "advisories": [],
       "disputes": [],
@@ -286,17 +286,17 @@
     },
     {
       "repo": "DoumanAsh/xxhash-rust",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-11-15T13:37:20Z",
-        "stars": 308,
+        "pushed_at": "2026-12-18T13:16:42Z",
+        "stars": 309,
         "license": "BSL-1.0"
       },
       "crate": {
         "name": "xxhash-rust",
-        "downloads": 172014317,
-        "recent_downloads": 68969182,
+        "downloads": 179896523,
+        "recent_downloads": 74089807,
         "versions": 28,
         "yanked": 0,
         "updated_at": "2026-11-15T13:38:51.385871Z"
@@ -305,7 +305,7 @@
         "stories": 0,
         "comments": 2,
         "stars_per_day": 0.1,
-        "download_share": 0.401
+        "download_share": 0.412
       },
       "advisories": [],
       "disputes": [],
@@ -313,16 +313,16 @@
     },
     {
       "repo": "GitoxideLabs/gitoxide",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T20:51:36Z",
-        "stars": 12249,
+        "pushed_at": "2026-12-21T13:11:15Z",
+        "stars": 12271,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "gitoxide",
-        "downloads": 112055,
+        "downloads": 112097,
         "recent_downloads": 1306,
         "versions": 70,
         "yanked": 0,
@@ -344,26 +344,26 @@
     },
     {
       "repo": "JackDanger/gzippy",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-12T07:17:00Z",
+        "pushed_at": "2026-12-21T12:55:26Z",
         "stars": 7,
         "license": "Zlib"
       },
       "crate": {
         "name": "gzippy",
-        "downloads": 1021,
-        "recent_downloads": 889,
-        "versions": 6,
+        "downloads": 1040,
+        "recent_downloads": 903,
+        "versions": 8,
         "yanked": 0,
-        "updated_at": "2026-12-11T02:01:24.931107Z"
+        "updated_at": "2026-12-20T22:22:15.694035Z"
       },
       "attention": {
         "stories": 1,
         "comments": 0,
         "stars_per_day": 0.0,
-        "download_share": 0.871
+        "download_share": 0.868
       },
       "advisories": [],
       "disputes": [],
@@ -371,17 +371,17 @@
     },
     {
       "repo": "JoshuaBOUCHAT/radixox",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T17:37:10Z",
+        "pushed_at": "2026-12-20T23:59:38Z",
         "stars": 3,
         "license": ""
       },
       "crate": {
         "name": "radixox",
-        "downloads": 66,
-        "recent_downloads": 21,
+        "downloads": 70,
+        "recent_downloads": 25,
         "versions": 5,
         "yanked": 0,
         "updated_at": "2026-12-14T17:33:14.368918Z"
@@ -390,7 +390,7 @@
         "stories": 0,
         "comments": 0,
         "stars_per_day": 0.0,
-        "download_share": 0.318
+        "download_share": 0.357
       },
       "advisories": [],
       "disputes": [],
@@ -398,7 +398,7 @@
     },
     {
       "repo": "Kobzol/cargo-pgo",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-04-25T09:05:58Z",
@@ -407,8 +407,8 @@
       },
       "crate": {
         "name": "cargo-pgo",
-        "downloads": 91654,
-        "recent_downloads": 22963,
+        "downloads": 94470,
+        "recent_downloads": 25326,
         "versions": 13,
         "yanked": 0,
         "updated_at": "2026-01-25T14:23:32.000777Z"
@@ -417,7 +417,7 @@
         "stories": 3,
         "comments": 0,
         "stars_per_day": 0.5,
-        "download_share": 0.251
+        "download_share": 0.268
       },
       "advisories": [],
       "disputes": [],
@@ -425,20 +425,20 @@
     },
     {
       "repo": "M-Compressors/mzstd",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-11T10:17:56Z",
-        "stars": 34,
+        "pushed_at": "2026-12-21T12:55:09Z",
+        "stars": 36,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "mzstd",
-        "downloads": 22521,
-        "recent_downloads": 22521,
-        "versions": 19,
+        "downloads": 32110,
+        "recent_downloads": 32110,
+        "versions": 21,
         "yanked": 0,
-        "updated_at": "2026-11-26T19:48:45.932732Z"
+        "updated_at": "2026-12-21T09:59:17.55106Z"
       },
       "attention": {
         "stories": 1,
@@ -452,11 +452,11 @@
     },
     {
       "repo": "Qiskit/rustworkx",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T14:23:55Z",
-        "stars": 1799,
+        "pushed_at": "2026-12-21T10:05:13Z",
+        "stars": 1802,
         "license": "Apache-2.0"
       },
       "crate": null,
@@ -473,11 +473,11 @@
     },
     {
       "repo": "RoaringBitmap/roaring-rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-08T13:04:19Z",
-        "stars": 976,
+        "stars": 977,
         "license": "Apache-2.0"
       },
       "crate": null,
@@ -498,18 +498,18 @@
     },
     {
       "repo": "ShayanAbbas1/dbdelve",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T19:25:29Z",
-        "stars": 2700,
+        "pushed_at": "2026-12-21T12:32:43Z",
+        "stars": 2890,
         "license": "GPL-3.0"
       },
       "crate": null,
       "attention": {
         "stories": 2,
         "comments": 3,
-        "stars_per_day": 22.7,
+        "stars_per_day": 22.9,
         "download_share": null
       },
       "advisories": [],
@@ -523,10 +523,10 @@
     },
     {
       "repo": "Sqrilizz/ffind",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-07T18:03:57Z",
+        "pushed_at": "2026-12-20T16:27:13Z",
         "stars": 0,
         "license": "MIT"
       },
@@ -544,7 +544,7 @@
     },
     {
       "repo": "Stoeoef/rstar",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2022-12-29T12:38:58Z",
@@ -565,17 +565,17 @@
     },
     {
       "repo": "TimelyDataflow/differential-dataflow",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T22:04:27Z",
-        "stars": 3049,
+        "pushed_at": "2026-12-21T05:35:22Z",
+        "stars": 3053,
         "license": "MIT"
       },
       "crate": {
         "name": "differential-dataflow",
-        "downloads": 622298,
-        "recent_downloads": 152612,
+        "downloads": 630859,
+        "recent_downloads": 149793,
         "versions": 46,
         "yanked": 0,
         "updated_at": "2026-11-22T22:12:52.95785Z"
@@ -584,7 +584,7 @@
         "stories": 39,
         "comments": 249,
         "stars_per_day": 0.7,
-        "download_share": 0.245
+        "download_share": 0.237
       },
       "advisories": [],
       "disputes": [],
@@ -596,17 +596,17 @@
     },
     {
       "repo": "XiangpengHao/bbtree",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-23T18:47:48Z",
-        "stars": 686,
+        "stars": 687,
         "license": "NOASSERTION"
       },
       "crate": {
         "name": "bbtree",
-        "downloads": 19857,
-        "recent_downloads": 19857,
+        "downloads": 25318,
+        "recent_downloads": 25318,
         "versions": 10,
         "yanked": 0,
         "updated_at": "2026-11-16T19:17:16.882836Z"
@@ -614,7 +614,7 @@
       "attention": {
         "stories": 3,
         "comments": 6,
-        "stars_per_day": 10.2,
+        "stars_per_day": 9.3,
         "download_share": 1.000
       },
       "advisories": [],
@@ -627,17 +627,17 @@
     },
     {
       "repo": "Xudong-Huang/may_minihttp",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-15T09:51:30Z",
-        "stars": 955,
+        "stars": 958,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "may_minihttp",
-        "downloads": 35087,
-        "recent_downloads": 2036,
+        "downloads": 35208,
+        "recent_downloads": 2043,
         "versions": 12,
         "yanked": 0,
         "updated_at": "2024-09-22T09:07:27.092335Z"
@@ -658,7 +658,7 @@
     },
     {
       "repo": "abbycin/mace",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-09T02:51:07Z",
@@ -667,7 +667,7 @@
       },
       "crate": null,
       "attention": {
-        "stories": 261,
+        "stories": 262,
         "comments": 565,
         "stars_per_day": 0.0,
         "download_share": null
@@ -679,7 +679,7 @@
     },
     {
       "repo": "alexfaisca/sparx",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-29T23:31:41Z",
@@ -700,11 +700,11 @@
     },
     {
       "repo": "apache/arrow-rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T23:22:10Z",
-        "stars": 3694,
+        "pushed_at": "2026-12-21T06:45:19Z",
+        "stars": 3695,
         "license": "Apache-2.0"
       },
       "crate": null,
@@ -721,17 +721,17 @@
     },
     {
       "repo": "apache/datafusion",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T23:05:24Z",
-        "stars": 9800,
+        "pushed_at": "2026-12-21T13:28:11Z",
+        "stars": 9827,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "datafusion",
-        "downloads": 36742153,
-        "recent_downloads": 10135155,
+        "downloads": 37796324,
+        "recent_downloads": 10568306,
         "versions": 126,
         "yanked": 0,
         "updated_at": "2026-11-24T00:26:31.996934Z"
@@ -740,7 +740,7 @@
         "stories": 111,
         "comments": 487,
         "stars_per_day": 4.7,
-        "download_share": 0.276
+        "download_share": 0.280
       },
       "advisories": [],
       "disputes": [
@@ -760,26 +760,26 @@
     },
     {
       "repo": "apache/iggy",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T23:10:07Z",
-        "stars": 5446,
+        "pushed_at": "2026-12-21T13:09:26Z",
+        "stars": 5464,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "iggy",
-        "downloads": 405640,
-        "recent_downloads": 100441,
-        "versions": 201,
+        "downloads": 412916,
+        "recent_downloads": 101894,
+        "versions": 204,
         "yanked": 0,
-        "updated_at": "2026-12-09T22:56:53.260139Z"
+        "updated_at": "2026-12-19T19:40:19.968688Z"
       },
       "attention": {
-        "stories": 42,
-        "comments": 182,
+        "stories": 44,
+        "comments": 188,
         "stars_per_day": 4.0,
-        "download_share": 0.248
+        "download_share": 0.247
       },
       "advisories": [],
       "disputes": [],
@@ -787,7 +787,7 @@
     },
     {
       "repo": "arthurprs/canopydb",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2025-11-22T23:15:10Z",
@@ -796,8 +796,8 @@
       },
       "crate": {
         "name": "canopydb",
-        "downloads": 7632,
-        "recent_downloads": 1001,
+        "downloads": 7650,
+        "recent_downloads": 974,
         "versions": 7,
         "yanked": 0,
         "updated_at": "2025-11-22T23:15:24.78969Z"
@@ -806,7 +806,7 @@
         "stories": 0,
         "comments": 0,
         "stars_per_day": 0.2,
-        "download_share": 0.131
+        "download_share": 0.127
       },
       "advisories": [],
       "disputes": [],
@@ -814,17 +814,17 @@
     },
     {
       "repo": "ashvardanian/NumKong",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T19:44:47Z",
-        "stars": 1925,
+        "pushed_at": "2026-12-20T23:51:53Z",
+        "stars": 1926,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "numkong",
-        "downloads": 606408,
-        "recent_downloads": 412431,
+        "downloads": 650185,
+        "recent_downloads": 443072,
         "versions": 27,
         "yanked": 0,
         "updated_at": "2026-11-01T00:00:59.236457Z"
@@ -833,7 +833,7 @@
         "stories": 1,
         "comments": 2,
         "stars_per_day": 1.4,
-        "download_share": 0.680
+        "download_share": 0.681
       },
       "advisories": [],
       "disputes": [],
@@ -841,17 +841,17 @@
     },
     {
       "repo": "ashvardanian/fork_union",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-12T01:15:36Z",
-        "stars": 391,
+        "pushed_at": "2026-12-20T23:51:53Z",
+        "stars": 390,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "fork_union",
-        "downloads": 24519,
-        "recent_downloads": 3302,
+        "downloads": 24616,
+        "recent_downloads": 3138,
         "versions": 29,
         "yanked": 0,
         "updated_at": "2026-03-22T22:43:58.179034Z"
@@ -859,8 +859,8 @@
       "attention": {
         "stories": 4,
         "comments": 9,
-        "stars_per_day": 0.7,
-        "download_share": 0.135
+        "stars_per_day": 0.6,
+        "download_share": 0.127
       },
       "advisories": [],
       "disputes": [],
@@ -868,26 +868,26 @@
     },
     {
       "repo": "astral-sh/ruff",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T22:45:06Z",
-        "stars": 51903,
+        "pushed_at": "2026-12-21T13:04:00Z",
+        "stars": 52104,
         "license": "MIT"
       },
       "crate": {
         "name": "ruff",
-        "downloads": 19501,
-        "recent_downloads": 7585,
-        "versions": 25,
+        "downloads": 20700,
+        "recent_downloads": 8719,
+        "versions": 26,
         "yanked": 0,
-        "updated_at": "2026-12-10T16:25:32.740173Z"
+        "updated_at": "2026-12-17T17:08:57.253318Z"
       },
       "attention": {
         "stories": 97,
-        "comments": 1222,
+        "comments": 1223,
         "stars_per_day": 32.7,
-        "download_share": 0.389
+        "download_share": 0.421
       },
       "advisories": [],
       "disputes": [
@@ -910,7 +910,7 @@
     },
     {
       "repo": "awgn/plumbrs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-18T05:51:14Z",
@@ -919,8 +919,8 @@
       },
       "crate": {
         "name": "plumbrs",
-        "downloads": 1428,
-        "recent_downloads": 262,
+        "downloads": 1429,
+        "recent_downloads": 196,
         "versions": 74,
         "yanked": 0,
         "updated_at": "2026-11-18T05:51:36.757261Z"
@@ -929,7 +929,7 @@
         "stories": 0,
         "comments": 2,
         "stars_per_day": 0.0,
-        "download_share": 0.183
+        "download_share": 0.137
       },
       "advisories": [],
       "disputes": [],
@@ -937,7 +937,7 @@
     },
     {
       "repo": "awgn/statico",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-18T05:47:35Z",
@@ -947,7 +947,7 @@
       "crate": {
         "name": "statico",
         "downloads": 998,
-        "recent_downloads": 154,
+        "recent_downloads": 128,
         "versions": 58,
         "yanked": 0,
         "updated_at": "2026-11-18T05:48:18.645849Z"
@@ -956,7 +956,7 @@
         "stories": 53,
         "comments": 167,
         "stars_per_day": 0.0,
-        "download_share": 0.154
+        "download_share": 0.128
       },
       "advisories": [],
       "disputes": [],
@@ -968,26 +968,26 @@
     },
     {
       "repo": "awslabs/shuttle",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-11T23:27:13Z",
-        "stars": 1155,
+        "stars": 1161,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "shuttle",
-        "downloads": 8955249,
-        "recent_downloads": 3327031,
+        "downloads": 9379679,
+        "recent_downloads": 3555622,
         "versions": 33,
         "yanked": 0,
         "updated_at": "2026-12-11T23:26:49.535134Z"
       },
       "attention": {
         "stories": 1070,
-        "comments": 12664,
+        "comments": 12669,
         "stars_per_day": 0.5,
-        "download_share": 0.372
+        "download_share": 0.379
       },
       "advisories": [],
       "disputes": [],
@@ -995,11 +995,11 @@
     },
     {
       "repo": "bheisler/criterion.rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-04-23T01:57:38Z",
-        "stars": 5559,
+        "stars": 5562,
         "license": "Apache-2.0"
       },
       "crate": null,
@@ -1016,7 +1016,7 @@
     },
     {
       "repo": "bodil/im-rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": true,
         "pushed_at": "2024-08-19T20:59:41Z",
@@ -1037,23 +1037,23 @@
     },
     {
       "repo": "bytecodealliance/wasmtime",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T23:05:17Z",
-        "stars": 18986,
+        "pushed_at": "2026-12-21T12:28:26Z",
+        "stars": 19025,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "wasmtime",
-        "downloads": 51146920,
-        "recent_downloads": 15625919,
-        "versions": 254,
+        "downloads": 52770664,
+        "recent_downloads": 16147203,
+        "versions": 259,
         "yanked": 0,
-        "updated_at": "2026-12-05T01:20:47.100311Z"
+        "updated_at": "2026-12-21T01:38:27.63625Z"
       },
       "attention": {
-        "stories": 75,
+        "stories": 76,
         "comments": 629,
         "stars_per_day": 5.6,
         "download_share": 0.306
@@ -1072,17 +1072,17 @@
     },
     {
       "repo": "bytedance/monoio",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-16T08:48:43Z",
-        "stars": 5149,
+        "stars": 5151,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "monoio",
-        "downloads": 1872241,
-        "recent_downloads": 334498,
+        "downloads": 1892463,
+        "recent_downloads": 323275,
         "versions": 26,
         "yanked": 0,
         "updated_at": "2024-08-20T08:39:14.705845Z"
@@ -1091,7 +1091,7 @@
         "stories": 5,
         "comments": 53,
         "stars_per_day": 2.8,
-        "download_share": 0.179
+        "download_share": 0.171
       },
       "advisories": [],
       "disputes": [],
@@ -1099,17 +1099,17 @@
     },
     {
       "repo": "cberner/redb",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T04:43:27Z",
-        "stars": 5071,
+        "pushed_at": "2026-12-20T04:43:01Z",
+        "stars": 5086,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "redb",
-        "downloads": 19423356,
-        "recent_downloads": 8202699,
+        "downloads": 20236743,
+        "recent_downloads": 8565106,
         "versions": 82,
         "yanked": 0,
         "updated_at": "2026-12-02T21:25:19.894473Z"
@@ -1118,7 +1118,7 @@
         "stories": 12,
         "comments": 22,
         "stars_per_day": 1.7,
-        "download_share": 0.422
+        "download_share": 0.423
       },
       "advisories": [],
       "disputes": [],
@@ -1130,26 +1130,26 @@
     },
     {
       "repo": "cloudflare/pingora",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-07T17:12:06Z",
-        "stars": 28394,
+        "stars": 28470,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "pingora",
-        "downloads": 10372424,
-        "recent_downloads": 1158747,
+        "downloads": 10454407,
+        "recent_downloads": 1159740,
         "versions": 13,
         "yanked": 0,
         "updated_at": "2026-11-03T00:45:18.50223Z"
       },
       "attention": {
         "stories": 39,
-        "comments": 111,
+        "comments": 112,
         "stars_per_day": 21.5,
-        "download_share": 0.112
+        "download_share": 0.111
       },
       "advisories": [],
       "disputes": [],
@@ -1161,7 +1161,7 @@
     },
     {
       "repo": "cloudwego/sonic-rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-13T08:13:56Z",
@@ -1170,8 +1170,8 @@
       },
       "crate": {
         "name": "sonic-rs",
-        "downloads": 9844061,
-        "recent_downloads": 3677724,
+        "downloads": 10084719,
+        "recent_downloads": 3482336,
         "versions": 50,
         "yanked": 0,
         "updated_at": "2026-11-19T13:49:38.743275Z"
@@ -1180,7 +1180,7 @@
         "stories": 6,
         "comments": 1,
         "stars_per_day": 0.8,
-        "download_share": 0.374
+        "download_share": 0.345
       },
       "advisories": [],
       "disputes": [],
@@ -1192,17 +1192,17 @@
     },
     {
       "repo": "cozodb/cozo",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2024-12-04T12:49:06Z",
-        "stars": 4160,
+        "stars": 4163,
         "license": "MPL-2.0"
       },
       "crate": {
         "name": "cozo",
-        "downloads": 146143,
-        "recent_downloads": 34023,
+        "downloads": 148652,
+        "recent_downloads": 35245,
         "versions": 20,
         "yanked": 0,
         "updated_at": "2023-12-11T08:13:14.019443Z"
@@ -1211,7 +1211,7 @@
         "stories": 9,
         "comments": 58,
         "stars_per_day": 2.7,
-        "download_share": 0.233
+        "download_share": 0.237
       },
       "advisories": [],
       "disputes": [
@@ -1227,17 +1227,17 @@
     },
     {
       "repo": "crossbeam-rs/crossbeam",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-13T04:43:43Z",
-        "stars": 8725,
+        "pushed_at": "2026-12-16T20:30:02Z",
+        "stars": 8734,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "crossbeam",
-        "downloads": 175066668,
-        "recent_downloads": 36353431,
+        "downloads": 178355137,
+        "recent_downloads": 37208672,
         "versions": 37,
         "yanked": 0,
         "updated_at": "2026-09-05T17:47:37.499898Z"
@@ -1246,7 +1246,7 @@
         "stories": 16,
         "comments": 210,
         "stars_per_day": 2.1,
-        "download_share": 0.208
+        "download_share": 0.209
       },
       "advisories": [
         {
@@ -1264,20 +1264,20 @@
     },
     {
       "repo": "danthegoodman1/lionturtle",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-11T21:43:37Z",
+        "pushed_at": "2026-12-18T18:15:09Z",
         "stars": 2,
         "license": ""
       },
       "crate": {
         "name": "lionturtle",
-        "downloads": 331,
-        "recent_downloads": 331,
-        "versions": 19,
+        "downloads": 366,
+        "recent_downloads": 366,
+        "versions": 20,
         "yanked": 0,
-        "updated_at": "2026-12-11T21:47:19.635138Z"
+        "updated_at": "2026-12-18T18:20:09.551694Z"
       },
       "attention": {
         "stories": 0,
@@ -1291,17 +1291,17 @@
     },
     {
       "repo": "dimforge/nalgebra",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-27T08:16:42Z",
-        "stars": 4833,
+        "stars": 4834,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "nalgebra",
-        "downloads": 111153848,
-        "recent_downloads": 21778680,
+        "downloads": 113049131,
+        "recent_downloads": 22342476,
         "versions": 124,
         "yanked": 0,
         "updated_at": "2026-05-24T16:12:14.939059Z"
@@ -1310,7 +1310,7 @@
         "stories": 8,
         "comments": 57,
         "stars_per_day": 1.0,
-        "download_share": 0.196
+        "download_share": 0.198
       },
       "advisories": [
         {
@@ -1322,18 +1322,18 @@
     },
     {
       "repo": "dimforge/rapier",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-01T21:48:29Z",
-        "stars": 6310,
+        "stars": 6416,
         "license": "Apache-2.0"
       },
       "crate": null,
       "attention": {
-        "stories": 26,
+        "stories": 28,
         "comments": 191,
-        "stars_per_day": 2.7,
+        "stars_per_day": 2.8,
         "download_share": null
       },
       "advisories": [],
@@ -1343,26 +1343,26 @@
     },
     {
       "repo": "emilk/egui",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T16:57:18Z",
-        "stars": 32841,
+        "pushed_at": "2026-12-18T16:24:33Z",
+        "stars": 32966,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "egui",
-        "downloads": 36709681,
-        "recent_downloads": 13070646,
-        "versions": 68,
+        "downloads": 37960206,
+        "recent_downloads": 13799447,
+        "versions": 69,
         "yanked": 0,
-        "updated_at": "2026-12-01T16:28:47.221441Z"
+        "updated_at": "2026-12-15T14:21:09.030098Z"
       },
       "attention": {
-        "stories": 87,
-        "comments": 788,
+        "stories": 89,
+        "comments": 793,
         "stars_per_day": 11.4,
-        "download_share": 0.356
+        "download_share": 0.364
       },
       "advisories": [],
       "disputes": [
@@ -1378,17 +1378,17 @@
     },
     {
       "repo": "fjall-rs/fjall",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-13T21:33:06Z",
-        "stars": 2481,
+        "pushed_at": "2026-12-20T23:27:32Z",
+        "stars": 2489,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "fjall",
-        "downloads": 2654687,
-        "recent_downloads": 1065509,
+        "downloads": 2788227,
+        "recent_downloads": 1143875,
         "versions": 103,
         "yanked": 0,
         "updated_at": "2026-10-25T21:18:52.196587Z"
@@ -1397,7 +1397,7 @@
         "stories": 17,
         "comments": 15,
         "stars_per_day": 2.2,
-        "download_share": 0.401
+        "download_share": 0.410
       },
       "advisories": [],
       "disputes": [],
@@ -1405,7 +1405,7 @@
     },
     {
       "repo": "flamegraph-rs/flamegraph",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-14T14:48:48Z",
@@ -1414,17 +1414,17 @@
       },
       "crate": {
         "name": "flamegraph",
-        "downloads": 1048562,
-        "recent_downloads": 45907,
+        "downloads": 1050967,
+        "recent_downloads": 45299,
         "versions": 34,
         "yanked": 0,
         "updated_at": "2026-11-02T11:36:07.300552Z"
       },
       "attention": {
-        "stories": 61,
+        "stories": 62,
         "comments": 259,
         "stars_per_day": 2.1,
-        "download_share": 0.044
+        "download_share": 0.043
       },
       "advisories": [],
       "disputes": [],
@@ -1432,17 +1432,17 @@
     },
     {
       "repo": "foyer-rs/foyer",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-07T03:05:05Z",
-        "stars": 1864,
+        "stars": 1867,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "foyer",
-        "downloads": 15825339,
-        "recent_downloads": 4149937,
+        "downloads": 16077890,
+        "recent_downloads": 3990242,
         "versions": 69,
         "yanked": 0,
         "updated_at": "2026-09-09T08:25:17.182151Z"
@@ -1451,7 +1451,7 @@
         "stories": 16,
         "comments": 230,
         "stars_per_day": 1.4,
-        "download_share": 0.262
+        "download_share": 0.248
       },
       "advisories": [],
       "disputes": [],
@@ -1459,7 +1459,7 @@
     },
     {
       "repo": "gmilano/fast-grep-rust",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-31T05:52:37Z",
@@ -1480,17 +1480,17 @@
     },
     {
       "repo": "gungraun/gungraun",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T00:26:58Z",
-        "stars": 356,
+        "pushed_at": "2026-12-21T01:51:45Z",
+        "stars": 358,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "gungraun",
-        "downloads": 2664387,
-        "recent_downloads": 1886841,
+        "downloads": 2854916,
+        "recent_downloads": 2032109,
         "versions": 14,
         "yanked": 0,
         "updated_at": "2026-11-28T10:36:34.816868Z"
@@ -1499,7 +1499,7 @@
         "stories": 0,
         "comments": 2,
         "stars_per_day": 0.3,
-        "download_share": 0.708
+        "download_share": 0.712
       },
       "advisories": [],
       "disputes": [],
@@ -1507,11 +1507,11 @@
     },
     {
       "repo": "gyscos/zstd-rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T21:52:21Z",
-        "stars": 675,
+        "pushed_at": "2026-12-18T17:28:12Z",
+        "stars": 676,
         "license": "BSD-3-Clause"
       },
       "crate": null,
@@ -1528,17 +1528,17 @@
     },
     {
       "repo": "huggingface/candle",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T16:36:14Z",
-        "stars": 21546,
+        "pushed_at": "2026-12-17T12:10:04Z",
+        "stars": 21585,
         "license": "Apache-2.0"
       },
       "crate": null,
       "attention": {
-        "stories": 196,
-        "comments": 4264,
+        "stories": 197,
+        "comments": 4270,
         "stars_per_day": 16.9,
         "download_share": null
       },
@@ -1549,26 +1549,26 @@
     },
     {
       "repo": "hyperium/hyper",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T15:44:17Z",
-        "stars": 16555,
+        "pushed_at": "2026-12-15T14:11:32Z",
+        "stars": 16567,
         "license": "MIT"
       },
       "crate": {
         "name": "hyper",
-        "downloads": 1269988031,
-        "recent_downloads": 350290025,
+        "downloads": 1303498105,
+        "recent_downloads": 365297775,
         "versions": 255,
         "yanked": 0,
         "updated_at": "2026-12-07T15:45:20.565523Z"
       },
       "attention": {
-        "stories": 1834,
-        "comments": 34619,
+        "stories": 1838,
+        "comments": 34700,
         "stars_per_day": 3.7,
-        "download_share": 0.276
+        "download_share": 0.280
       },
       "advisories": [
         {
@@ -1598,26 +1598,26 @@
     },
     {
       "repo": "ibraheemdev/papaya",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-08-21T22:06:43Z",
-        "stars": 967,
+        "stars": 968,
         "license": "MIT"
       },
       "crate": {
         "name": "papaya",
-        "downloads": 20723296,
-        "recent_downloads": 10222856,
+        "downloads": 21882328,
+        "recent_downloads": 10757364,
         "versions": 17,
         "yanked": 0,
         "updated_at": "2026-08-21T22:03:50.199574Z"
       },
       "attention": {
         "stories": 18,
-        "comments": 191,
+        "comments": 192,
         "stars_per_day": 0.9,
-        "download_share": 0.493
+        "download_share": 0.492
       },
       "advisories": [],
       "disputes": [],
@@ -1625,7 +1625,7 @@
     },
     {
       "repo": "ignotusnemo/paramo1d",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-15T09:55:26Z",
@@ -1650,18 +1650,18 @@
     },
     {
       "repo": "indexable-inc/blaze",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T20:24:27Z",
-        "stars": 3338,
+        "pushed_at": "2026-12-21T13:32:26Z",
+        "stars": 3439,
         "license": "Apache-2.0"
       },
       "crate": null,
       "attention": {
         "stories": 453,
-        "comments": 2764,
-        "stars_per_day": 59.6,
+        "comments": 2766,
+        "stars_per_day": 54.6,
         "download_share": null
       },
       "advisories": [],
@@ -1675,17 +1675,17 @@
     },
     {
       "repo": "indexmap-rs/indexmap",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-12T01:44:52Z",
-        "stars": 2528,
+        "stars": 2531,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "indexmap",
-        "downloads": 2125288925,
-        "recent_downloads": 587399770,
+        "downloads": 2183103682,
+        "recent_downloads": 612551877,
         "versions": 58,
         "yanked": 0,
         "updated_at": "2026-12-12T01:44:41.021751Z"
@@ -1694,7 +1694,7 @@
         "stories": 0,
         "comments": 29,
         "stars_per_day": 0.7,
-        "download_share": 0.276
+        "download_share": 0.281
       },
       "advisories": [],
       "disputes": [],
@@ -1702,7 +1702,7 @@
     },
     {
       "repo": "jackyzha0/eg-strider",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-23T08:36:03Z",
@@ -1713,7 +1713,7 @@
       "attention": {
         "stories": 0,
         "comments": 0,
-        "stars_per_day": 0.7,
+        "stars_per_day": 0.6,
         "download_share": null
       },
       "advisories": [],
@@ -1727,7 +1727,7 @@
     },
     {
       "repo": "jamesgober/emdb-rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-13T01:01:54Z",
@@ -1748,7 +1748,7 @@
     },
     {
       "repo": "kmesh-net/orion",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-09-24T10:33:16Z",
@@ -1757,8 +1757,8 @@
       },
       "crate": null,
       "attention": {
-        "stories": 596,
-        "comments": 5082,
+        "stories": 597,
+        "comments": 5088,
         "stars_per_day": 0.1,
         "download_share": null
       },
@@ -1779,17 +1779,17 @@
     },
     {
       "repo": "ljedrz/nachalnik",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-08T19:53:48Z",
+        "pushed_at": "2026-12-21T10:30:55Z",
         "stars": 13,
         "license": "MIT"
       },
       "crate": {
         "name": "nachalnik",
-        "downloads": 869,
-        "recent_downloads": 655,
+        "downloads": 877,
+        "recent_downloads": 578,
         "versions": 27,
         "yanked": 0,
         "updated_at": "2026-11-26T13:37:03.381065Z"
@@ -1798,7 +1798,7 @@
         "stories": 2,
         "comments": 0,
         "stars_per_day": 0.1,
-        "download_share": 0.754
+        "download_share": 0.659
       },
       "advisories": [],
       "disputes": [],
@@ -1806,26 +1806,26 @@
     },
     {
       "repo": "longbridge/gpui-kit",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T22:41:42Z",
-        "stars": 22701,
+        "pushed_at": "2026-12-21T11:03:29Z",
+        "stars": 23652,
         "license": "NOASSERTION"
       },
       "crate": {
         "name": "gpui-kit",
-        "downloads": 918679,
-        "recent_downloads": 909148,
-        "versions": 20,
+        "downloads": 1092662,
+        "recent_downloads": 1076270,
+        "versions": 21,
         "yanked": 0,
-        "updated_at": "2026-12-14T09:29:00.913419Z"
+        "updated_at": "2026-12-21T03:08:49.557738Z"
       },
       "attention": {
         "stories": 4,
-        "comments": 30,
-        "stars_per_day": 24.8,
-        "download_share": 0.990
+        "comments": 31,
+        "stars_per_day": 25.7,
+        "download_share": 0.985
       },
       "advisories": [],
       "disputes": [],
@@ -1833,7 +1833,7 @@
     },
     {
       "repo": "malcolmvr/graphrs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-08-24T13:21:44Z",
@@ -1842,8 +1842,8 @@
       },
       "crate": {
         "name": "graphrs",
-        "downloads": 137902,
-        "recent_downloads": 95114,
+        "downloads": 147887,
+        "recent_downloads": 104784,
         "versions": 30,
         "yanked": 0,
         "updated_at": "2026-08-24T13:20:40.544023Z"
@@ -1852,7 +1852,7 @@
         "stories": 0,
         "comments": 0,
         "stars_per_day": 0.0,
-        "download_share": 0.690
+        "download_share": 0.709
       },
       "advisories": [],
       "disputes": [],
@@ -1864,17 +1864,17 @@
     },
     {
       "repo": "moka-rs/moka",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-12T12:52:55Z",
-        "stars": 2762,
+        "stars": 2772,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "moka",
-        "downloads": 184937807,
-        "recent_downloads": 59613996,
+        "downloads": 190641839,
+        "recent_downloads": 61755256,
         "versions": 68,
         "yanked": 0,
         "updated_at": "2026-08-09T23:29:26.591998Z"
@@ -1883,7 +1883,7 @@
         "stories": 41,
         "comments": 745,
         "stars_per_day": 1.1,
-        "download_share": 0.322
+        "download_share": 0.324
       },
       "advisories": [],
       "disputes": [
@@ -1899,7 +1899,7 @@
     },
     {
       "repo": "nnethercote/dhat-rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2025-02-20T20:03:09Z",
@@ -1920,26 +1920,26 @@
     },
     {
       "repo": "ntex-rs/ntex",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T22:52:51Z",
-        "stars": 2576,
+        "pushed_at": "2026-12-21T10:20:21Z",
+        "stars": 2584,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "ntex",
-        "downloads": 1264109,
-        "recent_downloads": 200906,
-        "versions": 296,
+        "downloads": 1286057,
+        "recent_downloads": 214869,
+        "versions": 299,
         "yanked": 0,
-        "updated_at": "2026-12-13T10:50:27.963088Z"
+        "updated_at": "2026-12-20T07:33:16.967963Z"
       },
       "attention": {
         "stories": 2,
         "comments": 13,
         "stars_per_day": 1.0,
-        "download_share": 0.159
+        "download_share": 0.167
       },
       "advisories": [],
       "disputes": [
@@ -1959,17 +1959,17 @@
     },
     {
       "repo": "nvzqz/divan",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-07-19T21:31:51Z",
-        "stars": 1486,
+        "stars": 1489,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "divan",
-        "downloads": 12689715,
-        "recent_downloads": 4877493,
+        "downloads": 13017615,
+        "recent_downloads": 4722920,
         "versions": 23,
         "yanked": 0,
         "updated_at": "2025-04-10T03:02:21.356522Z"
@@ -1978,7 +1978,7 @@
         "stories": 65,
         "comments": 927,
         "stars_per_day": 1.2,
-        "download_share": 0.384
+        "download_share": 0.363
       },
       "advisories": [],
       "disputes": [],
@@ -1986,17 +1986,17 @@
     },
     {
       "repo": "oconnor663/rfcs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-11-02T22:34:42Z",
+        "pushed_at": "2026-12-18T21:56:02Z",
         "stars": 0,
         "license": "Apache-2.0"
       },
       "crate": null,
       "attention": {
-        "stories": 358,
-        "comments": 5106,
+        "stories": 360,
+        "comments": 5108,
         "stars_per_day": 0.0,
         "download_share": null
       },
@@ -2007,17 +2007,17 @@
     },
     {
       "repo": "orlp/foldhash",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-07-03T14:19:29Z",
-        "stars": 396,
+        "stars": 398,
         "license": "Zlib"
       },
       "crate": {
         "name": "foldhash",
-        "downloads": 1011961898,
-        "recent_downloads": 440526001,
+        "downloads": 1058061625,
+        "recent_downloads": 465514404,
         "versions": 7,
         "yanked": 0,
         "updated_at": "2025-08-23T19:14:01.103482Z"
@@ -2026,7 +2026,7 @@
         "stories": 2,
         "comments": 9,
         "stars_per_day": 0.5,
-        "download_share": 0.435
+        "download_share": 0.440
       },
       "advisories": [],
       "disputes": [],
@@ -2038,17 +2038,17 @@
     },
     {
       "repo": "oxc-project/oxc",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T23:23:42Z",
-        "stars": 23849,
+        "pushed_at": "2026-12-21T13:31:05Z",
+        "stars": 23954,
         "license": "MIT"
       },
       "crate": {
         "name": "oxc",
-        "downloads": 2951234,
-        "recent_downloads": 1426304,
+        "downloads": 3185448,
+        "recent_downloads": 1629735,
         "versions": 219,
         "yanked": 0,
         "updated_at": "2026-12-14T11:47:23.562312Z"
@@ -2057,7 +2057,7 @@
         "stories": 39,
         "comments": 127,
         "stars_per_day": 17.0,
-        "download_share": 0.483
+        "download_share": 0.512
       },
       "advisories": [],
       "disputes": [],
@@ -2069,11 +2069,11 @@
     },
     {
       "repo": "oxigraph/oxigraph",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T20:35:58Z",
-        "stars": 2109,
+        "pushed_at": "2026-12-19T19:41:00Z",
+        "stars": 2126,
         "license": "Apache-2.0"
       },
       "crate": null,
@@ -2090,17 +2090,17 @@
     },
     {
       "repo": "paradigmxyz/solar",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T16:24:50Z",
-        "stars": 628,
+        "pushed_at": "2026-12-21T09:10:49Z",
+        "stars": 629,
         "license": "Apache-2.0"
       },
       "crate": null,
       "attention": {
-        "stories": 11555,
-        "comments": 92899,
+        "stories": 11560,
+        "comments": 92722,
         "stars_per_day": 0.5,
         "download_share": null
       },
@@ -2111,18 +2111,18 @@
     },
     {
       "repo": "pawurb/hotpath-rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-11T21:03:02Z",
-        "stars": 1943,
+        "pushed_at": "2026-12-19T15:00:37Z",
+        "stars": 1949,
         "license": "MIT"
       },
       "crate": null,
       "attention": {
         "stories": 2,
         "comments": 1,
-        "stars_per_day": 4.2,
+        "stars_per_day": 4.1,
         "download_share": null
       },
       "advisories": [],
@@ -2136,17 +2136,17 @@
     },
     {
       "repo": "petgraph/petgraph",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-12T21:19:12Z",
-        "stars": 4080,
+        "stars": 4090,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "petgraph",
-        "downloads": 683977334,
-        "recent_downloads": 175356731,
+        "downloads": 700156989,
+        "recent_downloads": 181592873,
         "versions": 78,
         "yanked": 0,
         "updated_at": "2025-09-30T13:16:04.011947Z"
@@ -2155,7 +2155,7 @@
         "stories": 3,
         "comments": 91,
         "stars_per_day": 0.9,
-        "download_share": 0.256
+        "download_share": 0.259
       },
       "advisories": [],
       "disputes": [],
@@ -2163,26 +2163,26 @@
     },
     {
       "repo": "pola-rs/polars",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T22:52:24Z",
-        "stars": 40769,
+        "pushed_at": "2026-12-21T13:18:16Z",
+        "stars": 40839,
         "license": "MIT"
       },
       "crate": {
         "name": "polars",
-        "downloads": 18937817,
-        "recent_downloads": 4326848,
+        "downloads": 19162246,
+        "recent_downloads": 4325432,
         "versions": 126,
         "yanked": 0,
         "updated_at": "2026-08-06T09:11:43.305236Z"
       },
       "attention": {
         "stories": 216,
-        "comments": 1917,
+        "comments": 1918,
         "stars_per_day": 16.9,
-        "download_share": 0.228
+        "download_share": 0.226
       },
       "advisories": [],
       "disputes": [
@@ -2198,17 +2198,17 @@
     },
     {
       "repo": "pseitz/lz4_flex",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-11-26T07:38:36Z",
+        "pushed_at": "2026-12-21T06:45:38Z",
         "stars": 628,
         "license": "MIT"
       },
       "crate": {
         "name": "lz4_flex",
-        "downloads": 197538680,
-        "recent_downloads": 60652776,
+        "downloads": 203068036,
+        "recent_downloads": 62513472,
         "versions": 48,
         "yanked": 0,
         "updated_at": "2026-11-15T09:07:32.797714Z"
@@ -2217,7 +2217,7 @@
         "stories": 2,
         "comments": 2,
         "stars_per_day": 0.3,
-        "download_share": 0.307
+        "download_share": 0.308
       },
       "advisories": [
         {
@@ -2229,17 +2229,17 @@
     },
     {
       "repo": "qdrant/qdrant",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T23:04:32Z",
-        "stars": 36048,
+        "pushed_at": "2026-12-21T13:34:40Z",
+        "stars": 36123,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "qdrant",
-        "downloads": 3249,
-        "recent_downloads": 155,
+        "downloads": 3258,
+        "recent_downloads": 153,
         "versions": 1,
         "yanked": 0,
         "updated_at": "2024-04-18T09:32:08.578958Z"
@@ -2248,7 +2248,7 @@
         "stories": 209,
         "comments": 645,
         "stars_per_day": 15.1,
-        "download_share": 0.048
+        "download_share": 0.047
       },
       "advisories": [],
       "disputes": [
@@ -2278,17 +2278,17 @@
     },
     {
       "repo": "quickwit-oss/tantivy",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T16:59:31Z",
-        "stars": 16585,
+        "pushed_at": "2026-12-18T12:04:40Z",
+        "stars": 16614,
         "license": "MIT"
       },
       "crate": {
         "name": "tantivy",
-        "downloads": 24739881,
-        "recent_downloads": 6523820,
+        "downloads": 25408609,
+        "recent_downloads": 6805687,
         "versions": 64,
         "yanked": 0,
         "updated_at": "2026-10-17T11:17:43.527897Z"
@@ -2297,7 +2297,7 @@
         "stories": 45,
         "comments": 285,
         "stars_per_day": 4.2,
-        "download_share": 0.264
+        "download_share": 0.268
       },
       "advisories": [],
       "disputes": [],
@@ -2305,26 +2305,26 @@
     },
     {
       "repo": "quinn-rs/quinn",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T13:49:37Z",
-        "stars": 5382,
+        "pushed_at": "2026-12-21T13:02:24Z",
+        "stars": 5393,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "quinn",
-        "downloads": 497102390,
-        "recent_downloads": 191489090,
+        "downloads": 515450571,
+        "recent_downloads": 199865359,
         "versions": 41,
         "yanked": 0,
         "updated_at": "2026-09-14T10:08:47.662258Z"
       },
       "attention": {
-        "stories": 234,
+        "stories": 235,
         "comments": 1134,
         "stars_per_day": 1.7,
-        "download_share": 0.385
+        "download_share": 0.388
       },
       "advisories": [
         {
@@ -2344,17 +2344,17 @@
     },
     {
       "repo": "rayon-rs/rayon",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-27T18:13:46Z",
-        "stars": 13616,
+        "stars": 13624,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "rayon",
-        "downloads": 748319117,
-        "recent_downloads": 203437641,
+        "downloads": 767344847,
+        "recent_downloads": 211237013,
         "versions": 40,
         "yanked": 0,
         "updated_at": "2026-04-14T00:56:56.454086Z"
@@ -2363,7 +2363,7 @@
         "stories": 59,
         "comments": 689,
         "stars_per_day": 3.1,
-        "download_share": 0.272
+        "download_share": 0.275
       },
       "advisories": [],
       "disputes": [],
@@ -2371,7 +2371,7 @@
     },
     {
       "repo": "rch0wdhury/uringscope",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-15T16:27:24Z",
@@ -2392,17 +2392,17 @@
     },
     {
       "repo": "redbadger/crux",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T17:09:39Z",
-        "stars": 2909,
+        "pushed_at": "2026-12-20T19:50:01Z",
+        "stars": 2931,
         "license": "Apache-2.0"
       },
       "crate": null,
       "attention": {
-        "stories": 328,
-        "comments": 12750,
+        "stories": 330,
+        "comments": 12764,
         "stars_per_day": 1.9,
         "download_share": null
       },
@@ -2413,7 +2413,7 @@
     },
     {
       "repo": "redistill-io/redistill",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-14T14:01:35Z",
@@ -2434,17 +2434,17 @@
     },
     {
       "repo": "rkyv/rkyv",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-09-25T12:05:05Z",
-        "stars": 4417,
+        "stars": 4423,
         "license": "MIT"
       },
       "crate": {
         "name": "rkyv",
-        "downloads": 199892001,
-        "recent_downloads": 43495466,
+        "downloads": 203127499,
+        "recent_downloads": 43451496,
         "versions": 95,
         "yanked": 0,
         "updated_at": "2026-08-05T12:01:41.931822Z"
@@ -2453,7 +2453,7 @@
         "stories": 9,
         "comments": 62,
         "stars_per_day": 2.0,
-        "download_share": 0.218
+        "download_share": 0.214
       },
       "advisories": [
         {
@@ -2480,11 +2480,11 @@
     },
     {
       "repo": "rust-bio/rust-bio",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-09T15:47:46Z",
-        "stars": 1848,
+        "stars": 1849,
         "license": "MIT"
       },
       "crate": null,
@@ -2501,17 +2501,17 @@
     },
     {
       "repo": "rust-itertools/itertools",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-13T20:32:08Z",
-        "stars": 3190,
+        "pushed_at": "2026-12-19T19:25:03Z",
+        "stars": 3194,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "itertools",
-        "downloads": 2061228637,
-        "recent_downloads": 557617409,
+        "downloads": 2113115443,
+        "recent_downloads": 578552028,
         "versions": 132,
         "yanked": 0,
         "updated_at": "2026-12-13T20:26:53.073845Z"
@@ -2520,7 +2520,7 @@
         "stories": 54,
         "comments": 855,
         "stars_per_day": 0.7,
-        "download_share": 0.271
+        "download_share": 0.274
       },
       "advisories": [],
       "disputes": [],
@@ -2528,17 +2528,17 @@
     },
     {
       "repo": "rust-lang/hashbrown",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-07T19:13:32Z",
-        "stars": 3033,
+        "stars": 3034,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "hashbrown",
-        "downloads": 3542783321,
-        "recent_downloads": 1106209289,
+        "downloads": 3651874483,
+        "recent_downloads": 1155287126,
         "versions": 57,
         "yanked": 0,
         "updated_at": "2026-11-22T01:08:02.018306Z"
@@ -2547,7 +2547,7 @@
         "stories": 13,
         "comments": 121,
         "stars_per_day": 1.0,
-        "download_share": 0.312
+        "download_share": 0.316
       },
       "advisories": [
         {
@@ -2559,17 +2559,17 @@
     },
     {
       "repo": "rust-lang/miri",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T16:19:35Z",
-        "stars": 6823,
+        "pushed_at": "2026-12-21T08:12:56Z",
+        "stars": 6841,
         "license": "Apache-2.0"
       },
       "crate": null,
       "attention": {
         "stories": 52,
-        "comments": 917,
+        "comments": 920,
         "stars_per_day": 1.7,
         "download_share": null
       },
@@ -2580,26 +2580,26 @@
     },
     {
       "repo": "rust-lang/regex",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-18T21:15:37Z",
-        "stars": 4078,
+        "stars": 4081,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "regex",
-        "downloads": 1555967118,
-        "recent_downloads": 399573851,
+        "downloads": 1594820958,
+        "recent_downloads": 416448319,
         "versions": 170,
         "yanked": 0,
         "updated_at": "2026-11-19T05:14:10.234069Z"
       },
       "attention": {
-        "stories": 1791,
-        "comments": 20786,
+        "stories": 1794,
+        "comments": 20794,
         "stars_per_day": 0.9,
-        "download_share": 0.257
+        "download_share": 0.261
       },
       "advisories": [
         {
@@ -2619,17 +2619,17 @@
     },
     {
       "repo": "rust-ndarray/ndarray",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-27T14:54:56Z",
-        "stars": 4355,
+        "stars": 4360,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "ndarray",
-        "downloads": 164545670,
-        "recent_downloads": 43865931,
+        "downloads": 168838378,
+        "recent_downloads": 45739050,
         "versions": 93,
         "yanked": 0,
         "updated_at": "2026-01-10T23:19:18.256265Z"
@@ -2638,7 +2638,7 @@
         "stories": 17,
         "comments": 305,
         "stars_per_day": 1.0,
-        "download_share": 0.267
+        "download_share": 0.271
       },
       "advisories": [],
       "disputes": [],
@@ -2646,7 +2646,7 @@
     },
     {
       "repo": "rust-num/num-bigint",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-08-21T20:38:09Z",
@@ -2655,8 +2655,8 @@
       },
       "crate": {
         "name": "num-bigint",
-        "downloads": 867080290,
-        "recent_downloads": 281076455,
+        "downloads": 895696979,
+        "recent_downloads": 296251588,
         "versions": 35,
         "yanked": 0,
         "updated_at": "2026-07-05T01:20:47.603095Z"
@@ -2665,7 +2665,7 @@
         "stories": 1,
         "comments": 7,
         "stars_per_day": 0.2,
-        "download_share": 0.324
+        "download_share": 0.331
       },
       "advisories": [],
       "disputes": [],
@@ -2673,17 +2673,17 @@
     },
     {
       "repo": "samueltardieu/pathfinding",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T00:28:40Z",
-        "stars": 1094,
+        "pushed_at": "2026-12-16T20:08:11Z",
+        "stars": 1097,
         "license": ""
       },
       "crate": null,
       "attention": {
         "stories": 207,
-        "comments": 1356,
+        "comments": 1357,
         "stars_per_day": 0.3,
         "download_share": null
       },
@@ -2694,11 +2694,11 @@
     },
     {
       "repo": "sarah-quinones/faer-rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-22T02:29:50Z",
-        "stars": 2601,
+        "stars": 2603,
         "license": "MIT"
       },
       "crate": null,
@@ -2723,26 +2723,26 @@
     },
     {
       "repo": "sarah-quinones/pulp",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-09-08T11:23:22Z",
-        "stars": 380,
+        "stars": 381,
         "license": "MIT"
       },
       "crate": {
         "name": "pulp",
-        "downloads": 45861907,
-        "recent_downloads": 21760872,
+        "downloads": 47632248,
+        "recent_downloads": 22237277,
         "versions": 84,
         "yanked": 0,
         "updated_at": "2026-06-20T00:52:15.348522Z"
       },
       "attention": {
         "stories": 140,
-        "comments": 3241,
+        "comments": 3254,
         "stars_per_day": 0.2,
-        "download_share": 0.474
+        "download_share": 0.467
       },
       "advisories": [],
       "disputes": [],
@@ -2750,11 +2750,11 @@
     },
     {
       "repo": "servo/rust-smallvec",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T14:31:37Z",
-        "stars": 1777,
+        "pushed_at": "2026-12-21T03:48:34Z",
+        "stars": 1783,
         "license": "MIT"
       },
       "crate": null,
@@ -2771,26 +2771,26 @@
     },
     {
       "repo": "sharkdp/hyperfine",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-01T03:02:36Z",
-        "stars": 29492,
+        "stars": 29538,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "hyperfine",
-        "downloads": 820943,
-        "recent_downloads": 120244,
+        "downloads": 829768,
+        "recent_downloads": 116565,
         "versions": 31,
         "yanked": 0,
         "updated_at": "2026-10-07T21:17:20.921878Z"
       },
       "attention": {
         "stories": 14,
-        "comments": 339,
-        "stars_per_day": 9.1,
-        "download_share": 0.146
+        "comments": 340,
+        "stars_per_day": 9.0,
+        "download_share": 0.140
       },
       "advisories": [],
       "disputes": [],
@@ -2798,12 +2798,12 @@
     },
     {
       "repo": "siennathesane/cesiumdb",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-05-28T17:32:30Z",
+        "pushed_at": "2026-12-20T21:09:02Z",
         "stars": 2,
-        "license": "NOASSERTION"
+        "license": "GPL-3.0"
       },
       "crate": {
         "name": "cesiumdb",
@@ -2825,17 +2825,17 @@
     },
     {
       "repo": "simd-lite/simd-json",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-27T22:19:48Z",
-        "stars": 1446,
+        "stars": 1448,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "simd-json",
-        "downloads": 28989730,
-        "recent_downloads": 8291856,
+        "downloads": 29814018,
+        "recent_downloads": 8617087,
         "versions": 120,
         "yanked": 0,
         "updated_at": "2026-10-27T22:19:36.41957Z"
@@ -2844,7 +2844,7 @@
         "stories": 3,
         "comments": 32,
         "stars_per_day": 0.5,
-        "download_share": 0.286
+        "download_share": 0.289
       },
       "advisories": [
         {
@@ -2856,26 +2856,26 @@
     },
     {
       "repo": "slatedb/slatedb",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T22:50:30Z",
-        "stars": 3903,
+        "pushed_at": "2026-12-19T00:42:58Z",
+        "stars": 3927,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "slatedb",
-        "downloads": 3266047,
-        "recent_downloads": 1964080,
+        "downloads": 3380399,
+        "recent_downloads": 1967124,
         "versions": 36,
         "yanked": 0,
         "updated_at": "2026-11-07T23:16:03.979931Z"
       },
       "attention": {
         "stories": 16,
-        "comments": 80,
+        "comments": 81,
         "stars_per_day": 3.9,
-        "download_share": 0.601
+        "download_share": 0.582
       },
       "advisories": [],
       "disputes": [],
@@ -2883,26 +2883,26 @@
     },
     {
       "repo": "slint-ui/slint",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T19:28:03Z",
-        "stars": 24991,
+        "pushed_at": "2026-12-21T13:24:56Z",
+        "stars": 25078,
         "license": "NOASSERTION"
       },
       "crate": {
         "name": "slint",
-        "downloads": 3282446,
-        "recent_downloads": 1595070,
+        "downloads": 3477507,
+        "recent_downloads": 1744878,
         "versions": 54,
         "yanked": 0,
         "updated_at": "2026-11-24T09:29:03.622156Z"
       },
       "attention": {
         "stories": 82,
-        "comments": 556,
-        "stars_per_day": 10.3,
-        "download_share": 0.486
+        "comments": 557,
+        "stars_per_day": 10.4,
+        "download_share": 0.502
       },
       "advisories": [],
       "disputes": [
@@ -2918,7 +2918,7 @@
     },
     {
       "repo": "soumyarupsarkar/spargio",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-03-18T06:58:37Z",
@@ -2927,8 +2927,8 @@
       },
       "crate": {
         "name": "spargio",
-        "downloads": 1549,
-        "recent_downloads": 302,
+        "downloads": 1574,
+        "recent_downloads": 305,
         "versions": 23,
         "yanked": 0,
         "updated_at": "2026-03-18T06:59:31.183475Z"
@@ -2937,7 +2937,7 @@
         "stories": 0,
         "comments": 0,
         "stars_per_day": 0.0,
-        "download_share": 0.195
+        "download_share": 0.194
       },
       "advisories": [],
       "disputes": [],
@@ -2945,17 +2945,17 @@
     },
     {
       "repo": "spacejam/sled",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-04-04T14:52:13Z",
-        "stars": 9205,
+        "stars": 9208,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "sled",
-        "downloads": 19076556,
-        "recent_downloads": 3542303,
+        "downloads": 19307871,
+        "recent_downloads": 3354223,
         "versions": 105,
         "yanked": 0,
         "updated_at": "2024-10-11T14:17:55.198028Z"
@@ -2964,7 +2964,7 @@
         "stories": 98,
         "comments": 991,
         "stars_per_day": 2.3,
-        "download_share": 0.186
+        "download_share": 0.174
       },
       "advisories": [],
       "disputes": [],
@@ -2972,11 +2972,11 @@
     },
     {
       "repo": "srijs/rust-crc32fast",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-02T13:00:14Z",
-        "stars": 348,
+        "pushed_at": "2026-12-17T22:51:56Z",
+        "stars": 349,
         "license": "Apache-2.0"
       },
       "crate": null,
@@ -2997,17 +2997,17 @@
     },
     {
       "repo": "succinctlabs/flock",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-11-29T14:45:18Z",
+        "pushed_at": "2026-12-21T12:54:16Z",
         "stars": 101,
         "license": "Apache-2.0"
       },
       "crate": null,
       "attention": {
-        "stories": 1022,
-        "comments": 11404,
+        "stories": 1034,
+        "comments": 11487,
         "stars_per_day": 0.6,
         "download_share": null
       },
@@ -3018,17 +3018,17 @@
     },
     {
       "repo": "surrealdb/surrealkv",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-11-13T18:20:26Z",
-        "stars": 665,
+        "pushed_at": "2026-12-15T14:22:20Z",
+        "stars": 668,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "surrealkv",
-        "downloads": 1475055,
-        "recent_downloads": 461694,
+        "downloads": 1516447,
+        "recent_downloads": 474254,
         "versions": 65,
         "yanked": 0,
         "updated_at": "2026-11-11T21:57:35.821667Z"
@@ -3053,11 +3053,11 @@
     },
     {
       "repo": "timescale/pgvectorscale",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-14T22:51:11Z",
-        "stars": 3182,
+        "stars": 3183,
         "license": "PostgreSQL"
       },
       "crate": null,
@@ -3082,17 +3082,17 @@
     },
     {
       "repo": "tkaitchuck/aHash",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-12T00:49:24Z",
-        "stars": 1355,
+        "stars": 1356,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "ahash",
-        "downloads": 1005269802,
-        "recent_downloads": 235965468,
+        "downloads": 1027789988,
+        "recent_downloads": 245640539,
         "versions": 101,
         "yanked": 0,
         "updated_at": "2026-12-10T07:50:45.111494Z"
@@ -3101,7 +3101,7 @@
         "stories": 2,
         "comments": 35,
         "stars_per_day": 0.5,
-        "download_share": 0.235
+        "download_share": 0.239
       },
       "advisories": [],
       "disputes": [],
@@ -3109,26 +3109,26 @@
     },
     {
       "repo": "tokio-rs/axum",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T10:38:10Z",
-        "stars": 28225,
+        "pushed_at": "2026-12-17T09:01:50Z",
+        "stars": 28304,
         "license": "MIT"
       },
       "crate": {
         "name": "axum",
-        "downloads": 675549920,
-        "recent_downloads": 205146584,
+        "downloads": 695351868,
+        "recent_downloads": 214129182,
         "versions": 94,
         "yanked": 0,
         "updated_at": "2026-04-14T07:55:20.258398Z"
       },
       "attention": {
         "stories": 143,
-        "comments": 760,
+        "comments": 761,
         "stars_per_day": 13.9,
-        "download_share": 0.304
+        "download_share": 0.308
       },
       "advisories": [],
       "disputes": [
@@ -3144,17 +3144,17 @@
     },
     {
       "repo": "tokio-rs/io-uring",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-30T14:37:41Z",
-        "stars": 1794,
+        "stars": 1796,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "io-uring",
-        "downloads": 80098522,
-        "recent_downloads": 23533624,
+        "downloads": 82565693,
+        "recent_downloads": 24634179,
         "versions": 53,
         "yanked": 0,
         "updated_at": "2026-11-30T14:38:49.246198Z"
@@ -3163,7 +3163,7 @@
         "stories": 338,
         "comments": 2839,
         "stars_per_day": 0.7,
-        "download_share": 0.294
+        "download_share": 0.298
       },
       "advisories": [],
       "disputes": [],
@@ -3171,26 +3171,26 @@
     },
     {
       "repo": "tokio-rs/tokio",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-13T11:21:26Z",
-        "stars": 33984,
+        "pushed_at": "2026-12-20T19:57:14Z",
+        "stars": 34096,
         "license": "MIT"
       },
       "crate": {
         "name": "tokio",
-        "downloads": 1345262581,
-        "recent_downloads": 376467246,
-        "versions": 204,
+        "downloads": 1382320236,
+        "recent_downloads": 393284279,
+        "versions": 205,
         "yanked": 0,
-        "updated_at": "2026-12-11T23:00:03.520119Z"
+        "updated_at": "2026-12-20T19:49:08.560082Z"
       },
       "attention": {
-        "stories": 293,
-        "comments": 3154,
+        "stories": 294,
+        "comments": 3159,
         "stars_per_day": 9.1,
-        "download_share": 0.280
+        "download_share": 0.285
       },
       "advisories": [
         {
@@ -3235,26 +3235,26 @@
     },
     {
       "repo": "tracel-ai/burn",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T21:58:18Z",
-        "stars": 16454,
+        "pushed_at": "2026-12-21T06:16:57Z",
+        "stars": 16497,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "burn",
-        "downloads": 2806104,
-        "recent_downloads": 1414417,
+        "downloads": 2933128,
+        "recent_downloads": 1484392,
         "versions": 52,
         "yanked": 0,
         "updated_at": "2026-11-30T21:41:05.205925Z"
       },
       "attention": {
-        "stories": 2245,
-        "comments": 68708,
+        "stories": 2249,
+        "comments": 68808,
         "stars_per_day": 10.2,
-        "download_share": 0.504
+        "download_share": 0.506
       },
       "advisories": [],
       "disputes": [],
@@ -3262,7 +3262,7 @@
     },
     {
       "repo": "turbopuffer/alyze",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-11-13T16:12:42Z",
@@ -3271,8 +3271,8 @@
       },
       "crate": {
         "name": "alyze",
-        "downloads": 127115,
-        "recent_downloads": 113836,
+        "downloads": 144932,
+        "recent_downloads": 130954,
         "versions": 7,
         "yanked": 0,
         "updated_at": "2026-10-28T20:47:01.046434Z"
@@ -3281,7 +3281,7 @@
         "stories": 1,
         "comments": 0,
         "stars_per_day": 0.5,
-        "download_share": 0.896
+        "download_share": 0.904
       },
       "advisories": [],
       "disputes": [],
@@ -3289,26 +3289,26 @@
     },
     {
       "repo": "verus-lang/verus",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T23:12:31Z",
-        "stars": 4205,
+        "pushed_at": "2026-12-21T05:37:27Z",
+        "stars": 4425,
         "license": "MIT"
       },
       "crate": {
         "name": "verus",
-        "downloads": 2924,
-        "recent_downloads": 224,
+        "downloads": 2955,
+        "recent_downloads": 244,
         "versions": 1,
         "yanked": 0,
         "updated_at": "2024-03-13T18:59:33.987196Z"
       },
       "attention": {
-        "stories": 26,
-        "comments": 240,
-        "stars_per_day": 2.2,
-        "download_share": 0.077
+        "stories": 27,
+        "comments": 247,
+        "stars_per_day": 2.3,
+        "download_share": 0.083
       },
       "advisories": [],
       "disputes": [],
@@ -3316,11 +3316,11 @@
     },
     {
       "repo": "vigna/sux-rs",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-13T06:49:53Z",
-        "stars": 84,
+        "pushed_at": "2026-12-20T18:02:48Z",
+        "stars": 85,
         "license": "Apache-2.0"
       },
       "crate": null,
@@ -3337,7 +3337,7 @@
     },
     {
       "repo": "void-research/zero-pool",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-07T14:24:21Z",
@@ -3346,7 +3346,7 @@
       },
       "crate": {
         "name": "zero-pool",
-        "downloads": 7452,
+        "downloads": 7458,
         "recent_downloads": 109,
         "versions": 41,
         "yanked": 0,
@@ -3364,26 +3364,26 @@
     },
     {
       "repo": "vortex-data/vortex",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T23:13:01Z",
-        "stars": 3403,
+        "pushed_at": "2026-12-21T13:36:26Z",
+        "stars": 3421,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "vortex",
-        "downloads": 528508,
-        "recent_downloads": 270480,
+        "downloads": 593276,
+        "recent_downloads": 322848,
         "versions": 86,
         "yanked": 0,
         "updated_at": "2026-12-09T05:02:13.799039Z"
       },
       "attention": {
-        "stories": 696,
-        "comments": 2179,
+        "stories": 697,
+        "comments": 2184,
         "stars_per_day": 3.3,
-        "download_share": 0.512
+        "download_share": 0.544
       },
       "advisories": [],
       "disputes": [
@@ -3399,7 +3399,7 @@
     },
     {
       "repo": "wapplewhite4/fastdedup",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-02-24T18:25:10Z",
@@ -3420,26 +3420,26 @@
     },
     {
       "repo": "winnow-rs/winnow",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-07T23:36:41Z",
-        "stars": 995,
+        "pushed_at": "2026-12-19T03:01:40Z",
+        "stars": 998,
         "license": "NOASSERTION"
       },
       "crate": {
         "name": "winnow",
-        "downloads": 1360775650,
-        "recent_downloads": 460953057,
+        "downloads": 1405465193,
+        "recent_downloads": 480967394,
         "versions": 112,
         "yanked": 0,
         "updated_at": "2026-11-05T01:18:41.061954Z"
       },
       "attention": {
         "stories": 10,
-        "comments": 361,
+        "comments": 363,
         "stars_per_day": 0.7,
-        "download_share": 0.339
+        "download_share": 0.342
       },
       "advisories": [],
       "disputes": [],
@@ -3447,17 +3447,17 @@
     },
     {
       "repo": "xacrimon/dashmap",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-10-21T14:28:51Z",
-        "stars": 4210,
+        "stars": 4211,
         "license": "MIT"
       },
       "crate": {
         "name": "dashmap",
-        "downloads": 502892427,
-        "recent_downloads": 126151724,
+        "downloads": 514361171,
+        "recent_downloads": 130127378,
         "versions": 85,
         "yanked": 0,
         "updated_at": "2026-05-17T21:28:34.356251Z"
@@ -3466,7 +3466,7 @@
         "stories": 7,
         "comments": 26,
         "stars_per_day": 1.6,
-        "download_share": 0.251
+        "download_share": 0.253
       },
       "advisories": [
         {
@@ -3486,17 +3486,17 @@
     },
     {
       "repo": "ybouane/flashraw",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-06T20:13:33Z",
-        "stars": 141,
+        "stars": 144,
         "license": "Apache-2.0"
       },
       "crate": {
         "name": "flashraw",
-        "downloads": 8825,
-        "recent_downloads": 5447,
+        "downloads": 10198,
+        "recent_downloads": 6824,
         "versions": 7,
         "yanked": 0,
         "updated_at": "2026-12-06T20:15:34.012641Z"
@@ -3504,8 +3504,8 @@
       "attention": {
         "stories": 2,
         "comments": 0,
-        "stars_per_day": 1.9,
-        "download_share": 0.617
+        "stars_per_day": 1.8,
+        "download_share": 0.669
       },
       "advisories": [],
       "disputes": [],
@@ -3517,7 +3517,7 @@
     },
     {
       "repo": "yesint/molar",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-12-13T13:02:51Z",
@@ -3526,8 +3526,8 @@
       },
       "crate": {
         "name": "molar",
-        "downloads": 23019,
-        "recent_downloads": 593,
+        "downloads": 23037,
+        "recent_downloads": 603,
         "versions": 39,
         "yanked": 0,
         "updated_at": "2026-12-13T12:13:32.678241Z"
@@ -3544,18 +3544,18 @@
     },
     {
       "repo": "zed-industries/zed",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
-        "pushed_at": "2026-12-14T19:06:31Z",
-        "stars": 96858,
+        "pushed_at": "2026-12-21T02:51:48Z",
+        "stars": 97351,
         "license": "NOASSERTION"
       },
       "crate": null,
       "attention": {
-        "stories": 711,
-        "comments": 10614,
-        "stars_per_day": 45.6,
+        "stories": 713,
+        "comments": 10641,
+        "stars_per_day": 45.7,
         "download_share": null
       },
       "advisories": [],
@@ -3584,7 +3584,7 @@
     },
     {
       "repo": "zspacelabs/wordchipper",
-      "observed_at": "2026-12-14",
+      "observed_at": "2026-12-21",
       "github": {
         "archived": false,
         "pushed_at": "2026-05-14T18:46:39Z",
@@ -3593,8 +3593,8 @@
       },
       "crate": {
         "name": "wordchipper",
-        "downloads": 3462,
-        "recent_downloads": 1404,
+        "downloads": 3537,
+        "recent_downloads": 1337,
         "versions": 29,
         "yanked": 0,
         "updated_at": "2026-05-14T18:47:49.30656Z"
@@ -3603,7 +3603,7 @@
         "stories": 1,
         "comments": 0,
         "stars_per_day": 0.1,
-        "download_share": 0.406
+        "download_share": 0.378
       },
       "advisories": [],
       "disputes": [],
