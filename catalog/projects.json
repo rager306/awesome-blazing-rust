@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "misa77",
+      "url": "https://github.com/imazen/misa77",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "pure-Rust, `#![forbid(unsafe_code)]`-by-default `no_std` codec for the misa77 v0.9.0 format family (Light/Heavy/Entropy), aimed at write-once/read-many data",
+      "blazing": "2.5-5.4× faster decode than lz4_flex 0.14.2 and libzstd 1.6.0 (-3..19) at matched or tighter sizes - 4.6-16.2 GB/s on a pinned Zen 4 core (Silesia 32.5-45.9% ratio, image planes 12.8-22.0%), up to ~27 GB/s Light/Heavy on Apple Silicon; encode is slower than both baselines, so the claim is bounded to the decode Pareto front ([methodology, pinned peers, CSV/JSON](https://github.com/imazen/misa77/blob/main/benchmarks/README.md)).",
+      "arch": ["simd", "pure-rust-port", "feature-gated-safety", "no-std-friendly", "runtime-dispatch"]
     }
   ]
 }
