@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "leyline-http",
+      "url": "https://github.com/manaforged/leyline-http",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "async HTTP/1.1/2/3 client with sessions, crawling, and browser TLS fingerprints (BoringSSL handshake + Rust TLS 1.3 record layer)",
+      "blazing": "lowest client CPU per request in every workload of its own [BENCHMARKS.md](https://github.com/manaforged/leyline-http/blob/main/BENCHMARKS.md) suite (2026-12-01, Ryzen 9 9950X3D, 95% intervals, repro scripts): 10.97 µs CPU/req vs 18.15 (hyper-util) and 25.15 (reqwest) on HTTP/1.1 8 KiB at 669,738 req/s; 1.55× the req/s of wreq at 39% of its CPU; open-loop p99 122 µs vs 132 µs (h2) at a fixed 10k HTTP/2 req/s; tables keep rows where fasthttp and hyper-util lead on raw throughput.",
+      "arch": ["async-native", "tls-13", "thread-per-core"]
     }
   ]
 }
