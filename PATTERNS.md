@@ -28,7 +28,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `component-layer` | gpui-kit |  |
 | `connection-coalescing` | pingora |  |
 | `const-generics` | nalgebra |  |
-| `copy-on-write` | redb |  |
+| `copy-on-write` | redb, shodh-redb |  |
 | [`cost-model-driven`](decisions/001-cost-model-driven.md) | bbtree |  |
 | `data-parallel` | differential-dataflow, flashraw, gitoxide, oxc, mzstd, molar, wordchipper, gzippy, flock, ForkUnion |  |
 | `datalog` | cozo |  |
@@ -74,7 +74,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `miri-in-ci` | miri |  |
 | `multi-core-hash` | blake3 |  |
 | `no-python` | candle |  |
-| `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango |  |
+| `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango, shodh-redb |  |
 | `object-storage` | SlateDB |  |
 | `own-renderer` | zed |  |
 | `parallel-algos` | rustworkx, graphrs, sparx |  |
@@ -88,7 +88,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango |  |
 | `python-bridge` | rustworkx, molar |  |
 | `quality-vs-speed` | qdrant, foldhash, pgvectorscale |  |
-| `quantization` | qdrant, pgvectorscale |  |
+| `quantization` | qdrant, pgvectorscale, shodh-redb |  |
 | `query-optimization` | polars, datafusion |  |
 | `rank-select` | sux |  |
 | `read-optimized` | papaya |  |
@@ -98,7 +98,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `sandboxing` | wasmtime, nachalnik |  |
 | `sharding` | dashmap, glommio, apache/iggy, spargio, emdb, redistill |  |
 | `shuttle-in-ci` | bbtree |  |
-| `simd` | ripgrep, memchr, regex, hashbrown, blake3, xxhash-rust, crc32fast, bbtree, aho-corasick, sonic-rs, simd-json, polars, faer, nalgebra, rapier, pulp, flashraw, mzstd, fast-grep-rust, ffind, NumKong, flock |  |
+| `simd` | ripgrep, memchr, regex, hashbrown, blake3, xxhash-rust, crc32fast, bbtree, aho-corasick, sonic-rs, simd-json, polars, faer, nalgebra, rapier, pulp, flashraw, mzstd, fast-grep-rust, ffind, NumKong, flock, shodh-redb |  |
 | [`skills-in-repo`](decisions/005-skills-in-repo.md) | uringscope SKILL.md |  |
 | `sparql-engine` | oxigraph |  |
 | `speculative-parallel-decode` | flashraw |  |

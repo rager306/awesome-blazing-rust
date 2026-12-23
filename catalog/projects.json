@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "shodh-redb",
+      "url": "https://github.com/varun29ankuS/shodh-redb",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "single-file embedded multi-modal database (fork of redb): ACID key-value tables, native IVF-PQ vector search, blob store, TTL, CDC, `no_std` core",
+      "blazing": "author-run 5M-key KV bench (Windows 11, 24B keys/150B values): 1M random reads 1.97s vs RocksDB 5.70s, 1K individual writes 73ms vs LMDB 228ms and RocksDB 2,123ms — while LMDB wins range scans (1.76s vs 2.12s) and 32-thread reads (0.67s vs 1.23s); SIFT1M vector search 95.3% recall@1 at 1,018 queries/sec, single-threaded on an i7-1355U with 8 GB RAM, rerunnable via `cargo bench -p shodh-redb-bench` — [methodology + reproduce](https://github.com/varun29ankuS/shodh-redb/blob/main/BENCHMARKS.md).",
+      "arch": ["copy-on-write", "quantization", "simd", "no-std-friendly"]
     }
   ]
 }
