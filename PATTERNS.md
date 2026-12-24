@@ -58,7 +58,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `inline-keys` | bbtree |  |
 | `inline-storage` | smallvec |  |
 | `invariants-as-tests` | nachalnik |  |
-| `inverted-index` | tantivy, fast-grep-rust |  |
+| `inverted-index` | tantivy, fast-grep-rust, infino |  |
 | `io-driver` | tokio |  |
 | `io-uring` | glommio, monoio, io-uring, statico, plumbrs, apache/iggy, radixox, spargio |  |
 | `jit` | wasmtime, blaze |  |
@@ -75,7 +75,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `multi-core-hash` | blake3 |  |
 | `no-python` | candle |  |
 | `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango |  |
-| `object-storage` | SlateDB |  |
+| `object-storage` | SlateDB, infino |  |
 | `own-renderer` | zed |  |
 | `parallel-algos` | rustworkx, graphrs, sparx |  |
 | `partitioned` | fjall |  |
@@ -88,7 +88,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango |  |
 | `python-bridge` | rustworkx, molar |  |
 | `quality-vs-speed` | qdrant, foldhash, pgvectorscale |  |
-| `quantization` | qdrant, pgvectorscale |  |
+| `quantization` | qdrant, pgvectorscale, infino |  |
 | `query-optimization` | polars, datafusion |  |
 | `rank-select` | sux |  |
 | `read-optimized` | papaya |  |
