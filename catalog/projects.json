@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "tgrep",
+      "url": "https://github.com/microsoft/tgrep",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "trigram-indexed grep with a persistent client/server daemon that pre-builds an inverted index of three-byte fragments so queries touch only candidate files (ships inside GitHub Copilot CLI)",
+      "blazing": "author's 24 Aug 2026 sweep on GitHub-hosted CI runners, 6 repos x 3 platforms, index pre-built, avg latency per query vs ripgrep: 51.9x on gecko-dev macOS arm64 (643 ms vs 33,402 ms), 34.8x on linux Windows, geometric means 14.6x Windows / 8.61x macOS / 2.82x Linux, and ripgrep wins the one cell where match delivery dominates ([BENCHMARKS.md](https://github.com/microsoft/tgrep/blob/main/BENCHMARKS.md), per-repo run logs linked).",
+      "arch": ["inverted-index", "prefilter", "zero-copy", "data-parallel"]
     }
   ]
 }
