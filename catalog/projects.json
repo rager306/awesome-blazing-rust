@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "rust-miniss",
+      "url": "https://github.com/hu00yan/rust-miniss",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "thread-per-core async runtime for Linux (io_uring) and macOS (kqueue), Seastar/Monoio-inspired, with shard-local metrics snapshots and build-time io_uring feature knobs",
+      "blazing": "author-run wrk matrices on an 8-vCPU Linux VM (server CPUs 0-3, client CPUs 4-7) against monoio, glommio, tokio and compio: a single-round snapshot leads monoio at keep-alive 800 (816,255 vs 816,039 RPS) and keep-alive 200 (760,140 vs 734,245), but the five-round stability sample puts it 16-17% below monoio/compio at 32 connections (407,550 vs 489,076 RPS) with tokio best on p99 - the project itself grades these \"shape evidence, not a stable ranking\" ([methodology](https://raw.githubusercontent.com/hu00yan/rust-miniss/main/docs/review/performance-baseline-2026-07-14.md), [same-host A/B follow-up](https://raw.githubusercontent.com/hu00yan/rust-miniss/main/docs/review/performance-baseline-2026-10-15-vm.md)).",
+      "arch": ["thread-per-core", "io-uring"]
     }
   ]
 }
