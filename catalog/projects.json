@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "weavatrix-graph",
+      "url": "https://github.com/Weavatrix/weavatrix-graph",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "graph-algorithm library whose nodes and edges carry evidence (source spans, confidence, provenance) and whose algorithms run over compact CSR views instead of pointer-chasing adjacency lists",
+      "blazing": "criterion medians on one Windows 11 machine, Rust 1.97.1 (2 warmups + 11 runs, median of five harness medians): BFS 3.81x and SCC 3.43x faster vs petgraph 0.8.3 at 200k nodes/1M edges, Rayon edge betweenness 19.64x faster vs rustworkx-core 0.18 - and it prints its losing rows too (petgraph 11.6% faster on a pre-sorted baseline, Bellman-Ford 1.73x slower); methodology and reproduce commands in [Benchmarks](https://github.com/Weavatrix/weavatrix-graph#benchmarks).",
+      "arch": ["generic-graph", "parallel-algos", "cache-conscious-layout", "succinct"]
     }
   ]
 }

@@ -17,7 +17,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `btf-probe` | uringscope |  |
 | `bulk-loading` | rstar |  |
 | `c-binding` | zstd-safe, lionturtle, NumKong, ForkUnion |  |
-| `cache-conscious-layout` | hashbrown, taffy, eg-strider, sparx, radixox, rust-tango, ForkUnion |  |
+| `cache-conscious-layout` | hashbrown, taffy, eg-strider, sparx, radixox, rust-tango, ForkUnion, weavatrix-graph |  |
 | `classical-algorithms` | num-bigint, rust-bio |  |
 | `code-layout` | cargo-pgo |  |
 | `columnar` | tantivy, polars, apache-arrow-rs, datafusion, fastdedup, vortex |  |
@@ -44,7 +44,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | [`findings-as-verdicts`](decisions/002-findings-as-verdicts.md) | uringscope, uringscope SKILL.md |  |
 | `finite-fields` | arkworks, flock |  |
 | `finite-state-transducer` | fst |  |
-| `generic-graph` | petgraph, graphrs, sparx |  |
+| `generic-graph` | petgraph, graphrs, sparx, weavatrix-graph |  |
 | `generic-vertices` | pathfinding |  |
 | `gpu-rendered-ui` | zed, gpui-kit, dbdelve |  |
 | `hamt` | im |  |
@@ -77,7 +77,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango |  |
 | `object-storage` | SlateDB |  |
 | `own-renderer` | zed |  |
-| `parallel-algos` | rustworkx, graphrs, sparx |  |
+| `parallel-algos` | rustworkx, graphrs, sparx, weavatrix-graph |  |
 | `partitioned` | fjall |  |
 | `perf-integration` | cargo-flamegraph |  |
 | `pgo` | cargo-pgo |  |
@@ -106,7 +106,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `storage-backend-flag` | oxigraph |  |
 | `stringview` | apache-arrow-rs, datafusion |  |
 | `structural-sharing` | im |  |
-| `succinct` | sux |  |
+| `succinct` | sux, weavatrix-graph |  |
 | `table-driven` | crc32fast |  |
 | `tape-representation` | simd-json |  |
 | `thread-per-core` | glommio, monoio, statico, orion, apache/iggy, radixox |  |
