@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "mibz2",
+      "url": "https://github.com/lmmx/mibz2",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "std-only Rust bzip2 decoder (Rust crate plus Python bindings) that decodes separate blocks of one .bz2 file on parallel worker threads and inverts the Burrows-Wheeler transform as 32 interleaved chains per core so cache-missing loads stay in flight",
+      "blazing": "84 MB/s vs libbzip2 1.0.8's 34 MB/s on 1 thread, 155 MB/s at 4 threads, on a text corpus, best of 3 — author flags a shared 4-vCPU cloud VM and libbzip2 drifting 18→34 MB/s between runs ([benchmark disclosure](https://github.com/lmmx/mibz2#benchmark-disclosure)).",
+      "arch": ["data-parallel", "cache-conscious-layout", "simd"]
     }
   ]
 }
