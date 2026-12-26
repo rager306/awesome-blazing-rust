@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "UniGroth",
+      "url": "https://github.com/MeridianAlgo/UniGroth",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "hardened Groth16 zkSNARK in Rust, an ark-groth16 fork with Fiat-Shamir batch verification and verifier point checks always on",
+      "blazing": "prove 2^12 constraints on BLS12-381 in 14.0 ms vs 20.6 ms for ark-groth16 (1.47x), 134 ms vs 160 ms at 2^16, batch-verify 32 proofs in 7.6 ms vs 24.9 ms (3.3x) - author-run `cargo bench --bench groth16-benches` on a 12-thread ARM64 Windows machine ([performance table](https://github.com/MeridianAlgo/UniGroth#performance)); README itself flags run-to-run variance (earlier run gave 1.33x/1.08x).",
+      "arch": ["finite-fields", "batching"]
     }
   ]
 }
