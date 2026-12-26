@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "infino",
+      "url": "https://github.com/infino-ai/infino",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "Rust retrieval library: BM25, vector, hybrid and SQL search over one copy of data kept as ordinary Parquet on S3/Azure/local disk, with the search indexes embedded inside the file",
+      "blazing": "0.46× Lucene's time on top-k full-text queries (Search Benchmark, the Game, Infino 0.11.26, repro in the [README](https://github.com/infino-ai/infino)); ~13× less vCPU-seconds per query than Elasticsearch on ClickBench SQL; warm BM25 top-10 of 125 µs at 1M docs on Azure Blob with 4 pinned cores, commit `3aaffb64` ([recorded bench tables](https://raw.githubusercontent.com/infino-ai/infino/main/benches/README.md)).",
+      "arch": ["inverted-index", "object-storage", "quantization"]
     }
   ]
 }
