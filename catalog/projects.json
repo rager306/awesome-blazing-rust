@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "giong",
+      "url": "https://github.com/giong-run/Giong",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "thread-per-core async runtime for Rust services on Linux, built directly on io_uring (epoll fallback) with its own HTTP, TLS, gRPC and database crates, submitting everything an event-loop tick produces in one system call",
+      "blazing": "0.03 syscalls/request vs 2.05 raw Tokio; p99 5.9 ms vs Tokio 50.0 ms at 1,000 connections and 157.9k vs 124.3k req/s at 5,000; HTTPS 146.6k req/s vs 81.2k for Axum on the same rustls - medians of interleaved rounds, one identical server program per runtime, raw output checked into the repo, and a benchmark-lab section that also logs where it loses (Monoio, 1 core) ([methodology](https://github.com/giong-run/Giong/blob/main/docs/BENCHMARKS.md)).",
+      "arch": ["thread-per-core", "io-uring", "batching"]
     }
   ]
 }
