@@ -76,7 +76,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `no-python` | candle |  |
 | `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango |  |
 | `object-storage` | SlateDB |  |
-| `own-renderer` | zed |  |
+| `own-renderer` | zed, mmdr |  |
 | `parallel-algos` | rustworkx, graphrs, sparx |  |
 | `partitioned` | fjall |  |
 | `perf-integration` | cargo-flamegraph |  |
@@ -85,7 +85,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `prefilter` | regex |  |
 | `prefix-keys` | bbtree, radixox |  |
 | [`proof-carrying-performance`](decisions/003-proof-carrying-performance.md) | verus |  |
-| `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango |  |
+| `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango, mmdr |  |
 | `python-bridge` | rustworkx, molar |  |
 | `quality-vs-speed` | qdrant, foldhash, pgvectorscale |  |
 | `quantization` | qdrant, pgvectorscale |  |
@@ -102,7 +102,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | [`skills-in-repo`](decisions/005-skills-in-repo.md) | uringscope SKILL.md |  |
 | `sparql-engine` | oxigraph |  |
 | `speculative-parallel-decode` | flashraw |  |
-| `statistical-rigor` | hyperfine, criterion, solar |  |
+| `statistical-rigor` | hyperfine, criterion, solar, mmdr |  |
 | `storage-backend-flag` | oxigraph |  |
 | `stringview` | apache-arrow-rs, datafusion |  |
 | `structural-sharing` | im |  |
