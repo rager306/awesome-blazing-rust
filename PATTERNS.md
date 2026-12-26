@@ -36,7 +36,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `density-dependent` | roaring-rs |  |
 | `dst-in-ci` | shuttle |  |
 | `elm-architecture` | crux |  |
-| `embedded` | cozo, SurrealKV, canopydb, cesiumdb, mace |  |
+| `embedded` | cozo, SurrealKV, canopydb, cesiumdb, mace, kiban |  |
 | `embedded-first` | slint |  |
 | `epoch-reclamation` | crossbeam |  |
 | `extensible` | datafusion, vortex |  |
@@ -67,7 +67,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `kernel-matrix-in-ci` | uringscope |  |
 | `lock-free` | crossbeam, zero-pool, rust-tango, ForkUnion, emdb |  |
 | `lock-free-parallel-walk` | ripgrep, ffind |  |
-| `lsm` | fjall, SlateDB, SurrealKV, cesiumdb |  |
+| `lsm` | fjall, SlateDB, SurrealKV, cesiumdb, kiban |  |
 | `lsm-plus-btree` | sled, mace |  |
 | [`memory-bounded-streaming`](decisions/004-memory-bounded-streaming.md) | paramo1d |  |
 | `merkle-tree` | blake3 |  |
@@ -91,7 +91,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `quantization` | qdrant, pgvectorscale |  |
 | `query-optimization` | polars, datafusion |  |
 | `rank-select` | sux |  |
-| `read-optimized` | papaya |  |
+| `read-optimized` | papaya, kiban |  |
 | `recursive-proofs` | paramo1d, flock |  |
 | `relative-pointers` | rkyv |  |
 | `runtime-dispatch` | faer, pulp, NumKong |  |
