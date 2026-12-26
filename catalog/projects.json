@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "dryoc",
+      "url": "https://github.com/brndnmtthws/dryoc",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "pure-Rust, libsodium-compatible cryptography library (classic + typed Rust APIs) with post-quantum ML-KEM-768/X-Wing and runtime CPU feature detection",
+      "blazing": "Poly1305 19,087 MB/s vs libsodium 1.0.22's 4,451 MB/s (4.29x), XSalsa20-Poly1305 secretbox 3.27x, ML-KEM-768 decapsulation 3.80x — same process, same buffers, pinned commits, pinned core, median of three, on Xeon 6975P-C and Neoverse V3 ([BENCHMARKS.md](https://github.com/brndnmtthws/dryoc/blob/main/BENCHMARKS.md)).",
+      "arch": ["simd", "runtime-dispatch", "branchless"]
     }
   ]
 }
