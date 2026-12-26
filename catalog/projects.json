@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "regexr",
+      "url": "https://github.com/ml-rust/regexr",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "pure-Rust regex engine with lookarounds, backreferences, and on-the-fly compilation of patterns to native machine code (JIT) on x86-64 and aarch64, built as the matching backend for an LLM tokenizer",
+      "blazing": "author-run bench suite (`cargo bench --bench competitors`): regexr with JIT 3.91-4.09x vs the `regex` crate on log parsing (pcre2-jit: 3.57-3.71x) and 1.95-1.99x on URL extraction (pcre2-jit: 2.10-2.13x) across 7 workloads; the same table honestly reports non-JIT regexr at 0.80-0.87x of `regex` there, and no hardware spec is published ([benchmark table](https://docs.rs/crate/regexr/latest)).",
+      "arch": ["jit", "simd", "automata-compilation"]
     }
   ]
 }
