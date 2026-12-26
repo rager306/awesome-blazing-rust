@@ -26,7 +26,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `compact-index` | indexmap |  |
 | `compact-serialization` | fst |  |
 | `component-layer` | gpui-kit |  |
-| `connection-coalescing` | pingora |  |
+| `connection-coalescing` | pingora, OxiRoute |  |
 | `const-generics` | nalgebra |  |
 | `copy-on-write` | redb |  |
 | [`cost-model-driven`](decisions/001-cost-model-driven.md) | bbtree |  |
@@ -80,7 +80,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `parallel-algos` | rustworkx, graphrs, sparx |  |
 | `partitioned` | fjall |  |
 | `perf-integration` | cargo-flamegraph |  |
-| `pgo` | cargo-pgo |  |
+| `pgo` | cargo-pgo, OxiRoute |  |
 | `poseidon2-gf2` | paramo1d |  |
 | `prefilter` | regex |  |
 | `prefix-keys` | bbtree, radixox |  |
