@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "compio-pool",
+      "url": "https://github.com/artech-git/compio-pool",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "bb8-style connection pool for the compio io_uring runtime on Linux, built thread-per-core: one clonable `Send` pool blueprint plus a `!Send`, lock- and atomics-free thread-local sub-pool per pinned core (io_uring connections cannot cross threads), with LIFO idle lists, per-core admission slots and FIFO waiters, plus opt-in metrics, maintenance and shutdown",
+      "blazing": "author run on a named GCP VM (t2a-standard-32, Ampere Altra, 2026-10-04, loopback 512 B echo) against two named tokio baselines: 436 k req/s at 4 workers and 1.20 M at 12 vs tokio-per-core 348 k / 1.08 M (1.25x/1.11x) and 1.5-1.67x vs work-stealing tokio default, p99 365 µs vs 834 µs (tokio default, W=8), ~20% less server CPU per request and ~0.03-0.13 io_uring syscalls/request vs ~2.0; the same repo's methodology doc gives the counter-case - on a 16-vCPU x86 VM the per-core comparison is 0.91-0.96x at 512 B and the co-resident-client 16 KiB case loses, with wins elsewhere of 1.8-4x on file I/O ([method, tables, caveats](https://raw.githubusercontent.com/artech-git/compio-pool/experimental/docs/performance.md), per-run logs in docs/results/).",
+      "arch": ["thread-per-core", "io-uring", "lock-free", "sharding"]
     }
   ]
 }
