@@ -11,7 +11,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `automata-compilation` | regex, aho-corasick, alyze, wordchipper |  |
 | `backend-trait` | candle, burn |  |
 | `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill |  |
-| `bitmap-index` | roaring-rs, fast-grep-rust |  |
+| `bitmap-index` | roaring-rs, fast-grep-rust, kura |  |
 | `branchless` | memchr, foldhash |  |
 | `broad-phase-narrow-phase` | rapier |  |
 | `btf-probe` | uringscope |  |
@@ -58,7 +58,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `inline-keys` | bbtree |  |
 | `inline-storage` | smallvec |  |
 | `invariants-as-tests` | nachalnik |  |
-| `inverted-index` | tantivy, fast-grep-rust |  |
+| `inverted-index` | tantivy, fast-grep-rust, kura |  |
 | `io-driver` | tokio |  |
 | `io-uring` | glommio, monoio, io-uring, statico, plumbrs, apache/iggy, radixox, spargio |  |
 | `jit` | wasmtime, blaze |  |
@@ -88,7 +88,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango |  |
 | `python-bridge` | rustworkx, molar |  |
 | `quality-vs-speed` | qdrant, foldhash, pgvectorscale |  |
-| `quantization` | qdrant, pgvectorscale |  |
+| `quantization` | qdrant, pgvectorscale, kura |  |
 | `query-optimization` | polars, datafusion |  |
 | `rank-select` | sux |  |
 | `read-optimized` | papaya |  |
