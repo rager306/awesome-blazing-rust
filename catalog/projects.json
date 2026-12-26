@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "nexio",
+      "url": "https://github.com/isaim0011/nexio",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "thread-per-core async runtime with owned-buffer I/O: io_uring on Linux, an epoll/kqueue/IOCP portable backend elsewhere, one API covering TCP, UDP, Unix sockets, files, timers, TLS (rustls) and HTTP (hyper); read/write calls take a buffer and hand it back, so the kernel never writes into memory Rust still owns and cancelling an in-flight operation cannot free it early (Miri, Kani and fuzz-tested)",
+      "blazing": "author benchmark, server and load generator as separate processes pinned to different cores on one 2-vCPU Oracle VM, server CPU time read from /proc, 3+ runs per point ([report](https://github.com/isaim0011/nexio/blob/main/reports/split_benchmark_results.md)): TCP echo 6.75 µs server CPU per message vs compio 7.15, monoio 7.05-7.15 and tokio 7.60-7.85 (about 93% of that cost is the kernel TCP stack, not the runtime); 1M batched page-cache reads 1.455-1.479M IOPS vs monoio 1.357-1.465M and compio 1.268-1.338M at queue depth 128; scheduler spawn+await ~110 ns vs tokio ~168 ns, channel send+recv ~15.5 ns vs tokio ~39 ns; publishes its losses too (zero-copy sends slower at every size, 64K sequential reads level with compio/monoio, and a correction of its own earlier +16% claim).",
+      "arch": ["thread-per-core", "io-uring", "sharding", "miri-in-ci", "kernel-matrix-in-ci"]
     }
   ]
 }
