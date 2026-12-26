@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "solistore",
+      "url": "https://github.com/solisoft/solistore",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "embedded pure-Rust LSM key-value store where every commit is durable by default and concurrent writers share one fsync; built to replace RocksDB under SoliDB",
+      "blazing": "at 5M documents, medians of 3 with engines alternating on one machine: 1.43x updates, 1.45x mixed, 1.69-1.76x scans, up to 2.34x gets, 1.53-1.62x fsynced commits vs RocksDB 11.8.1 - plus an honest 0.49x full-durability load, where solistore fsyncs every commit and RocksDB's baseline writes sync none; 100 SIGKILL crashes lost 0 of 14.98M acknowledged writes. Methodology and raw per-run JSON: [README benchmarks](https://github.com/solisoft/solistore#benchmarks), [bench/results](https://github.com/solisoft/solistore/tree/main/bench/results).",
+      "arch": ["lsm", "embedded", "batching", "lock-free"]
     }
   ]
 }
