@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "zkmcu",
+      "url": "https://github.com/Niek-Kamer/zkmcu",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "no_std Rust zero-knowledge-proof verifiers for microcontrollers: Groth16 over BN254 and BLS12-381 plus a Plonky3 STARK verifier with dual-hash (Poseidon2 ∥ Blake3) FRI, all running on a $7 RP2350",
+      "blazing": "Groth16/BN254 verify 988 ms → 641 ms on Cortex-M33 vs stock crates.io substrate-bn, via hand-rolled ARMv8-M UMAAL Montgomery asm (a real snarkjs Semaphore proof: 761 ms); dual-hash PQ-STARK verify 1,611 ms on M33 / 2,041 ms on Hazard3 RV32 on one die at the same 150 MHz, measured on-device with DWT/mcycle cycle counters, 20 iterations, range <0.1% ([raw run artifact](https://raw.githubusercontent.com/Niek-Kamer/zkmcu/main/benchmarks/runs/2026-04-30-m33-pq-semaphore-dual-q17/result.toml)).",
+      "arch": ["finite-fields", "no-std-friendly", "poseidon2-gf2"]
     }
   ]
 }
