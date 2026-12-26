@@ -5,12 +5,12 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | Pattern | Used by | Removes |
 | --- | --- | --- |
 | `aes-ni` | ahash, fastdedup |  |
-| `alloc-tracking` | divan, dhat, hotpath-rs |  |
+| `alloc-tracking` | divan, dhat, hotpath-rs, dial9 |  |
 | `arrangement-indexing` | differential-dataflow |  |
 | `async-native` | quinn, hyper, ntex, plumbrs, orion, redistill |  |
 | `automata-compilation` | regex, aho-corasick, alyze, wordchipper |  |
 | `backend-trait` | candle, burn |  |
-| `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill |  |
+| `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill, dial9 |  |
 | `bitmap-index` | roaring-rs, fast-grep-rust |  |
 | `branchless` | memchr, foldhash |  |
 | `broad-phase-narrow-phase` | rapier |  |
@@ -24,7 +24,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `columnar-layout-optional` | ndarray |  |
 | `combinators` | winnow, ntex |  |
 | `compact-index` | indexmap |  |
-| `compact-serialization` | fst |  |
+| `compact-serialization` | fst, dial9 |  |
 | `component-layer` | gpui-kit |  |
 | `connection-coalescing` | pingora |  |
 | `const-generics` | nalgebra |  |
