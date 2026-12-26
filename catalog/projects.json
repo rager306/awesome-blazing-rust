@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "statesync-gkr",
+      "url": "https://github.com/Oraclizer/statesync-gkr",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "Rust sparse-GKR/sumcheck proof engine for sparse-Merkle state transitions, with its protocol and circuit compiler machine-checked in Isabelle/HOL",
+      "blazing": "6,470x faster proving and ~89x less peak process RAM than its own dense reference at circuit width 4096, and 34 ms 99th-percentile latency at 1,000 requests/s vs 440 ms for its own prior release measured the same day on a named dual AMD EPYC 9R45 192-core host, 3,300 requests/s on one connection with every proof byte-identical to the prior release ([methodology](https://github.com/Oraclizer/statesync-gkr/blob/main/docs/performance.md)).",
+      "arch": ["recursive-proofs", "finite-fields", "merkle-tree", "data-parallel"]
     }
   ]
 }
