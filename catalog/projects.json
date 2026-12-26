@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "traverse",
+      "url": "https://github.com/truespar/traverse",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "in-memory GQL/openCypher graph database (Rust server speaking Neo4j's Bolt protocol plus HTTP/gRPC/MCP, embeddable via C ABI and WASM, one-file `.tvdb` storage) built for read-heavy analytics",
+      "blazing": "author benchmark on the Pokec social graph (100k nodes / 1.77M edges, 33 query patterns): geometric-mean 7x vs Neo4j 2025.01.0 and 3.6x vs Memgraph 3.2.0 single-client (won 32/33 and 31/33), holding at 6.3-6.6x / 2.8-3.2x with 12-24 concurrent clients, plus 300-850 MB resident memory vs Neo4j 1.2-2.8 GB ([methodology](https://truespar.com/blog/introducing-traverse): 10 s per query, 3 warmups, P-cores pinned on i7-12700KF).",
+      "arch": ["query-optimization", "parallel-algos", "embedded"]
     }
   ]
 }
