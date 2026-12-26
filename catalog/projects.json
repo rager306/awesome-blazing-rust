@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "turbosort",
+      "url": "https://github.com/ampactor-labs/turbosort",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "sorting library for the ten primitive numeric types that picks its algorithm by slice length: AVX2/NEON sorting networks to 16 elements, a SIMD-leaf quicksort to 512, an LSD radix sort above, with an opt-in rayon-parallel entry point",
+      "blazing": "author benchmark with published criterion commands and a compare harness against std `sort_unstable`, voracious_radix_sort and Google Highway vqsort ([docs/BENCHMARKS.md](https://github.com/ampactor-labs/turbosort/blob/main/docs/BENCHMARKS.md), shared 4-vCPU Xeon cloud VM): random u32 1.8x-2.4x faster than std from 4K to 10M keys (10M: 12.12 vs 21.49 ns/key) and 7x-8x on fresh 8-16-key slices (16 keys: 1.41 vs 10.15 ns/key), 2.4x over voracious at 1M u32 - while conceding AVX-512 vqsort is 1.6-2.4x faster from 128 keys up (turbosort at 0.41x-0.62x of it) and random u64 only breaks even vs std.",
+      "arch": ["simd", "branchless", "runtime-dispatch"]
     }
   ]
 }
