@@ -10,7 +10,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `async-native` | quinn, hyper, ntex, plumbrs, orion, redistill |  |
 | `automata-compilation` | regex, aho-corasick, alyze, wordchipper |  |
 | `backend-trait` | candle, burn |  |
-| `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill |  |
+| `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill, SurrealMX |  |
 | `bitmap-index` | roaring-rs, fast-grep-rust |  |
 | `branchless` | memchr, foldhash |  |
 | `broad-phase-narrow-phase` | rapier |  |
@@ -36,7 +36,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `density-dependent` | roaring-rs |  |
 | `dst-in-ci` | shuttle |  |
 | `elm-architecture` | crux |  |
-| `embedded` | cozo, SurrealKV, canopydb, cesiumdb, mace |  |
+| `embedded` | cozo, SurrealKV, canopydb, cesiumdb, mace, SurrealMX |  |
 | `embedded-first` | slint |  |
 | `epoch-reclamation` | crossbeam |  |
 | `extensible` | datafusion, vortex |  |
@@ -65,7 +65,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `join-split` | rayon |  |
 | `kernel-fusion` | burn, NumKong |  |
 | `kernel-matrix-in-ci` | uringscope |  |
-| `lock-free` | crossbeam, zero-pool, rust-tango, ForkUnion, emdb |  |
+| `lock-free` | crossbeam, zero-pool, rust-tango, ForkUnion, emdb, SurrealMX |  |
 | `lock-free-parallel-walk` | ripgrep, ffind |  |
 | `lsm` | fjall, SlateDB, SurrealKV, cesiumdb |  |
 | `lsm-plus-btree` | sled, mace |  |
@@ -122,7 +122,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `wakeup-contract` | strict-future-contract |  |
 | `window-tinylfu` | moka |  |
 | `work-stealing` | tokio, rayon, pingora, ruff, graphrs, may_minihttp, ffind, spargio |  |
-| `zero-copy` | ripgrep, sux, itertools, winnow, apache-arrow-rs, rkyv, gitoxide, oxc, statico, ruff, orion, fast-grep-rust, sparx, gzippy, rust-tango, vortex |  |
+| `zero-copy` | ripgrep, sux, itertools, winnow, apache-arrow-rs, rkyv, gitoxide, oxc, statico, ruff, orion, fast-grep-rust, sparx, gzippy, rust-tango, vortex, SurrealMX |  |
 | `zero-macro-ergonomics` | axum |  |
 
 ---
