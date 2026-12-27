@@ -69,7 +69,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `lock-free-parallel-walk` | ripgrep, ffind |  |
 | `lsm` | fjall, SlateDB, SurrealKV, cesiumdb |  |
 | `lsm-plus-btree` | sled, mace |  |
-| [`memory-bounded-streaming`](decisions/004-memory-bounded-streaming.md) | paramo1d |  |
+| [`memory-bounded-streaming`](decisions/004-memory-bounded-streaming.md) | paramo1d, rgraph |  |
 | `merkle-tree` | blake3 |  |
 | `miri-in-ci` | miri |  |
 | `multi-core-hash` | blake3 |  |
@@ -77,7 +77,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango |  |
 | `object-storage` | SlateDB |  |
 | `own-renderer` | zed |  |
-| `parallel-algos` | rustworkx, graphrs, sparx |  |
+| `parallel-algos` | rustworkx, graphrs, sparx, rgraph |  |
 | `partitioned` | fjall |  |
 | `perf-integration` | cargo-flamegraph |  |
 | `pgo` | cargo-pgo |  |
@@ -122,7 +122,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `wakeup-contract` | strict-future-contract |  |
 | `window-tinylfu` | moka |  |
 | `work-stealing` | tokio, rayon, pingora, ruff, graphrs, may_minihttp, ffind, spargio |  |
-| `zero-copy` | ripgrep, sux, itertools, winnow, apache-arrow-rs, rkyv, gitoxide, oxc, statico, ruff, orion, fast-grep-rust, sparx, gzippy, rust-tango, vortex |  |
+| `zero-copy` | ripgrep, sux, itertools, winnow, apache-arrow-rs, rkyv, gitoxide, oxc, statico, ruff, orion, fast-grep-rust, sparx, gzippy, rust-tango, vortex, rgraph |  |
 | `zero-macro-ergonomics` | axum |  |
 
 ---

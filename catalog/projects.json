@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "rgraph",
+      "url": "https://github.com/unbatch/rgraph",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "memory-mapped CSR graph engine (embeddable Rust crate needing only memmap2, plus a CLI, HTTP service and language bindings) that stores a graph as one compact read-only snapshot file opened in under 1 ms and answers exact hop-constrained shortest paths, Yen k-shortest, temporal and local analytics on 100M+ node graphs",
+      "blazing": "author benchmarks on the public Common Crawl 2026 domain hostgraph (145.6M nodes / 3.33B arcs; i9-14900KF, 256 GiB DDR5, reproducible commands in docs): Afforest weak components 1.39 s (2.40B arcs/s), A*-guided pair query 79.39 ms p50 vs 240.7 ms for its own unpruned Bellman-Ford (3.03x), local PageRank 0.083 ms p50, 0.164 ms mmap open at 13.5 GiB/s prefault; builds the 250.6M-node / 4.39B-arc hostgraph at 1.51 GiB peak RSS inside an OS-enforced 8 GiB cap; hot RAM ~3.2 GiB at 100M nodes vs petgraph ~18-30 GiB (comparison-table estimate, not a run) ([methodology](https://github.com/unbatch/rgraph/blob/main/docs/benchmarks.md)).",
+      "arch": ["zero-copy", "memory-bounded-streaming", "parallel-algos"]
     }
   ]
 }
