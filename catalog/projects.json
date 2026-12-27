@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "corten",
+      "url": "https://github.com/corten-run/corten",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "server-rendered Rust fullstack web framework: `html!` JSX-like views, typed routes/fields/refs, SSE live data and plain-JavaScript browser behavior with no hydration or WASM",
+      "blazing": "at 64 users 43,186 req/s from memory and 12,773 over HTTP vs axum+Maud's 36,919/11,383, JSON API 52,406 req/s vs ntex's 46,175 (dated, pinned-commit workload runs; method, hosts and pass limits in [docs/performance.md](https://github.com/corten-run/corten/blob/main/docs/performance.md)); publishes its own losses too (r16 item pages 20,705/s vs axum+Maud 27,327).",
+      "arch": ["async-native", "typegen", "pgo"]
     }
   ]
 }

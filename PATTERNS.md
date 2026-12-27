@@ -7,7 +7,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `aes-ni` | ahash, fastdedup |  |
 | `alloc-tracking` | divan, dhat, hotpath-rs |  |
 | `arrangement-indexing` | differential-dataflow |  |
-| `async-native` | quinn, hyper, ntex, plumbrs, orion, redistill |  |
+| `async-native` | quinn, hyper, ntex, plumbrs, orion, redistill, corten |  |
 | `automata-compilation` | regex, aho-corasick, alyze, wordchipper |  |
 | `backend-trait` | candle, burn |  |
 | `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill |  |
@@ -80,7 +80,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `parallel-algos` | rustworkx, graphrs, sparx |  |
 | `partitioned` | fjall |  |
 | `perf-integration` | cargo-flamegraph |  |
-| `pgo` | cargo-pgo |  |
+| `pgo` | cargo-pgo, corten |  |
 | `poseidon2-gf2` | paramo1d |  |
 | `prefilter` | regex |  |
 | `prefix-keys` | bbtree, radixox |  |
@@ -113,7 +113,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `tls-13` | quinn |  |
 | `typed-effects` | crux |  |
 | `typed-parse-direct` | sonic-rs |  |
-| `typegen` | crux |  |
+| `typegen` | crux, corten |  |
 | `valgrind-based` | gungraun |  |
 | `vendor-pinning` | paramo1d |  |
 | `versioned-locks` | bbtree |  |
