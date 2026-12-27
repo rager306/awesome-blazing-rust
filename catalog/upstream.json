@@ -111,7 +111,7 @@
   {"repo": "tkaitchuck/aHash", "tag": "v0.8.17"},
   {"repo": "tokio-rs/axum", "tag": "axum-extra-v0.12.7"},
   {"repo": "tokio-rs/io-uring", "tag": "v0.7.17"},
-  {"repo": "tokio-rs/tokio", "tag": "tokio-1.55.0"},
+  {"repo": "tokio-rs/tokio", "tag": "tokio-1.55.1"},
   {"repo": "tracel-ai/burn", "tag": "v0.22.1"},
   {"repo": "turbopuffer/alyze", "tag": "dictionaries-v1"},
   {"repo": "verus-lang/verus", "tag": "release/0.2026.12.20.7c69201"},
