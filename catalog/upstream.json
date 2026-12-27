@@ -13,7 +13,7 @@
   {"repo": "JackDanger/gzippy", "tag": "v1.1.2"},
   {"repo": "JoshuaBOUCHAT/radixox", "tag": "v0.7.1"},
   {"repo": "Kobzol/cargo-pgo", "tag": "v0.3.0"},
-  {"repo": "M-Compressors/mzstd", "tag": "v0.2.19"},
+  {"repo": "M-Compressors/mzstd", "tag": "v0.2.20"},
   {"repo": "Qiskit/rustworkx", "tag": "0.18.1"},
   {"repo": "RoaringBitmap/roaring-rs", "tag": "v0.12.0"},
   {"repo": "ShayanAbbas1/dbdelve", "tag": "v0.9.0"},
