@@ -46,7 +46,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `finite-state-transducer` | fst |  |
 | `generic-graph` | petgraph, graphrs, sparx |  |
 | `generic-vertices` | pathfinding |  |
-| `gpu-rendered-ui` | zed, gpui-kit, dbdelve |  |
+| `gpu-rendered-ui` | zed, gpui-kit, dbdelve, dataviz |  |
 | `hamt` | im |  |
 | `hit-ratio-first` | moka, foyer |  |
 | `hnsw` | qdrant |  |
@@ -76,7 +76,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `no-python` | candle |  |
 | `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango |  |
 | `object-storage` | SlateDB |  |
-| `own-renderer` | zed |  |
+| `own-renderer` | zed, dataviz |  |
 | `parallel-algos` | rustworkx, graphrs, sparx |  |
 | `partitioned` | fjall |  |
 | `perf-integration` | cargo-flamegraph |  |
@@ -98,7 +98,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `sandboxing` | wasmtime, nachalnik |  |
 | `sharding` | dashmap, glommio, apache/iggy, spargio, emdb, redistill |  |
 | `shuttle-in-ci` | bbtree |  |
-| `simd` | ripgrep, memchr, regex, hashbrown, blake3, xxhash-rust, crc32fast, bbtree, aho-corasick, sonic-rs, simd-json, polars, faer, nalgebra, rapier, pulp, flashraw, mzstd, fast-grep-rust, ffind, NumKong, flock |  |
+| `simd` | ripgrep, memchr, regex, hashbrown, blake3, xxhash-rust, crc32fast, bbtree, aho-corasick, sonic-rs, simd-json, polars, faer, nalgebra, rapier, pulp, flashraw, mzstd, fast-grep-rust, ffind, NumKong, flock, dataviz |  |
 | [`skills-in-repo`](decisions/005-skills-in-repo.md) | uringscope SKILL.md |  |
 | `sparql-engine` | oxigraph |  |
 | `speculative-parallel-decode` | flashraw |  |
