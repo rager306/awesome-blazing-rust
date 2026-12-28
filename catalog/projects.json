@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "tanukijson",
+      "url": "https://github.com/danalec/tanukijson",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "zero-third-party-dependency multi-core SIMD JSON engine: tape/arena DOM, on-demand reader, JSON Pointer/JSONPath, minifier, and a columnar query layer",
+      "blazing": "author-run vs upstream `simdjson` AVX-512 (commit 0fd234a, equal threads, matching output checksums) on Ryzen 7 255, 14-corpus geomean: stage-1 scan 15.09 vs 13.91 GB/s (1.08x), tape DOM parse 2.81 vs 2.73 GB/s, compact serialize 3.46 vs 1.91 GB/s (1.81x), 10-thread NDJSON 28.50 vs 20.24 GB/s (1.41x) ([methodology](https://raw.githubusercontent.com/danalec/tanukijson/main/docs/benchmarks.md)).",
+      "arch": ["simd", "tape-representation", "runtime-dispatch"]
     }
   ]
 }
