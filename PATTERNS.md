@@ -26,7 +26,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `compact-index` | indexmap |  |
 | `compact-serialization` | fst |  |
 | `component-layer` | gpui-kit |  |
-| `connection-coalescing` | pingora |  |
+| `connection-coalescing` | pingora, rws |  |
 | `const-generics` | nalgebra |  |
 | `copy-on-write` | redb |  |
 | [`cost-model-driven`](decisions/001-cost-model-driven.md) | bbtree |  |
@@ -122,7 +122,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `wakeup-contract` | strict-future-contract |  |
 | `window-tinylfu` | moka |  |
 | `work-stealing` | tokio, rayon, pingora, ruff, graphrs, may_minihttp, ffind, spargio |  |
-| `zero-copy` | ripgrep, sux, itertools, winnow, apache-arrow-rs, rkyv, gitoxide, oxc, statico, ruff, orion, fast-grep-rust, sparx, gzippy, rust-tango, vortex |  |
+| `zero-copy` | ripgrep, sux, itertools, winnow, apache-arrow-rs, rkyv, gitoxide, oxc, statico, ruff, orion, fast-grep-rust, sparx, gzippy, rust-tango, vortex, rws |  |
 | `zero-macro-ergonomics` | axum |  |
 
 ---
