@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "From-scratch Rust rewrite of the Minecraft Java server (and client) that plays existing worlds and speaks the same protocol as the official server",
+      "blazing": "at 100 bots it is one of two servers (with Pumpkin) to hold 20 ticks/s — 46.7 ms mean tick against 74.6 ms/13.4 ticks/s for vanilla and 73.9 ms for Paper — while using the least CPU of the five (182% vs 340% vanilla) and 1.25 GB RAM vs the Java servers' ~4.2–4.8 GB; in the chunk-throughput pass it generates 329 new terrain chunks/s, 1.9x Pumpkin and 14x Paper, but stays 6–18% slower per tick than Pumpkin ([methodology](https://github.com/horizon-rust/horizon/blob/main/docs/performance/server-benchmarks.md)); same bots, world seed and settings for all five on one Ryzen 5 5600X, servers pinned to 4 cores and bots to 2, two rounds; caveats the authors state themselves: Pumpkin rejects none of the bots' moves, Paper changes some vanilla behaviour, and Java RAM numbers mirror a fixed 4 GB heap.",
+      "arch": ["sharding", "pure-rust-port"]
     }
   ]
 }
