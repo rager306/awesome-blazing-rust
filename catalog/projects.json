@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "gigatoken",
+      "url": "https://github.com/marcelroed/gigatoken",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "whole-file BPE tokenizer (Rust core, Python API) that replaces regex pre-tokenization with hand-tuned SIMD and reads the corpus itself so every core stays busy; HuggingFace/tiktoken compatibility mode included",
+      "blazing": "GPT-2 encoding of an 11.9 GB OpenWebText file at 24.53 GB/s on 2× EPYC 9565 (144 cores) vs HF tokenizers 24.8 MB/s (989×) and tiktoken 36.0 MB/s (681×); 8.79 GB/s on M4 Max (1,268× vs HF), 6.27 GB/s on Ryzen 7 9800X3D (106×); reproducible via `uvx gigatoken bench --validate`, whose sample runs print \"validation OK: 20401 documents match\" ([methodology](https://github.com/marcelroed/gigatoken#benchmark-details)).",
+      "arch": ["simd", "data-parallel", "cache-conscious-layout"]
     }
   ]
 }
