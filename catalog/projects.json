@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "doorbell",
+      "url": "https://github.com/JosiahParry/doorbell",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "HTTP/WebSocket server for R whose networking, parsing, routing, static files and caching run on Rust/hyper/tower threads while R only executes handlers; drop-in replacement for httpuv so Shiny, plumber2, fiery and ambiorix run unchanged",
+      "blazing": "[benchmarks article](https://josiahparry.github.io/doorbell/articles/benchmarks.html), oha at 32 keep-alive connections on one laptop vs httpuv in its fastest mode: 82,900 req/s vs 35,700 (text response from R), 67,400 vs 5,600 on 10 KB uploads (12x), 182,800 vs 31,100 on static files (5.9x); reproduction scripts in `bench/`.",
+      "arch": ["async-native", "c-binding"]
     }
   ]
 }
