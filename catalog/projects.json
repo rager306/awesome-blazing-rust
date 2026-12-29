@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "ArrowMetal",
+      "url": "https://github.com/singhpratech/ArrowMetal",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "Apache Arrow column compute on Apple-silicon GPUs via Metal (unified memory, copy-free), Swift core behind a C ABI with first-party crates.io crates (`arrowmetal`, `datafusion-arrowmetal`) that wire it into DataFusion as an optimizer rule",
+      "blazing": "DataFusion 55.1 full sorts 6.9×-28.8× vs DataFusion alone (50M-row ORDER BY int64: 69.74 ms vs 1,581.22 ms on an Apple M4 Max, 16 cores; 13,632 differential query pairs, 0 mismatches; methodology and raw CSVs in [docs/DATAFUSION.md](https://github.com/singhpratech/ArrowMetal/blob/main/docs/DATAFUSION.md)); also Polars MetalEngine 1.52×-11.54× vs Polars' faster engine and DuckDB rewrites 1.08×-5.32×, with 77 of 339 benchmark rows where the CPU stays ahead published with causes.",
+      "arch": ["columnar", "query-optimization", "c-binding"]
     }
   ]
 }
