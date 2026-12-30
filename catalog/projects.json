@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "ForgeKV",
+      "url": "https://github.com/ForgeKV/forgekv",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "Redis-compatible key-value server that spreads writes across cores with 256 independent shards, each with its own write-ahead log and in-memory table, over an SSD log-structured store",
+      "blazing": "memtier_benchmark, pipeline=16, 64B values: 1.96M GET/s at t=4 c=10 = 3.6x vs Redis 7 and 2.9x vs Dragonfly; 1.54M SET/s = 2.9x vs Redis 7; SET p99 4.8ms vs Redis 9.2ms at t=4 c=50 ([benchmark tables](https://github.com/ForgeKV/forgekv#benchmark-v2--forgekv-vs-redis-7-vs-dragonfly), repro script + results in [benchmark/redis-comparison](https://github.com/ForgeKV/forgekv/tree/main/benchmark/redis-comparison)).",
+      "arch": ["sharding", "lsm", "batching"]
     }
   ]
 }
