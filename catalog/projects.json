@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "dredge",
+      "url": "https://github.com/NozdormuCDN/dredge",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "pure-Rust multi-pattern regex, literal and capture engine (Hyperscan-style architecture, zero C FFI) for WAF/IDS and log scanning",
+      "blazing": "58.76 ms vs 107.34 ms (1.83x overall) against Vectorscan 5.4.14 on the 18-pattern HFTrader suite (13.26x on `[a-q][^u-z]{13}x`), plus 1.05-1.64x wins on OWASP CRS WAF suites with ~3x smaller compiled databases (548 KB vs 1860 KB), all cases checked at 100% match-count parity - and the per-pattern table honestly lists losses (0.09x on `(.*?,){13}z`) on a single Xeon Gold 6330 with AVX-512 ([methodology](https://github.com/NozdormuCDN/dredge#benchmarks-vs-vectorscan-5414)).",
+      "arch": ["pure-rust-port", "simd", "automata-compilation", "prefilter"]
     }
   ]
 }
