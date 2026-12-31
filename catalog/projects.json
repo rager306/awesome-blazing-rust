@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "kinetio",
+      "url": "https://github.com/gsoultan/kinetio",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "dependency-free thread-per-core async runtime built from scratch on io_uring (epoll/kqueue/IOCP fallbacks), with zero-alloc spawn, timers and channels and a BPF-steered `UdpGroup` that keeps each datagram on the CPU that received it",
+      "blazing": "spawn+join 35.9 ns at 0 allocs vs 182.2 ns/1 alloc for Tokio current_thread and 51.5 ns for Monoio on one pinned core of a 4-vCPU VM; hyper HTTP/1.1 163k req/s vs Tokio's 116k on 1 core, 336k vs 160k on 2; an idle connection holds 0.6-0.7 KiB vs 4.5-4.8 KiB; the benchmark doc names machine, versions and which rows its setup cannot settle ([docs/BENCHMARKS.md](https://github.com/gsoultan/kinetio/blob/main/docs/BENCHMARKS.md)).",
+      "arch": ["thread-per-core", "io-uring", "zero-copy", "batching"]
     }
   ]
 }
