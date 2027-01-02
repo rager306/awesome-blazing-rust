@@ -8,7 +8,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `alloc-tracking` | divan, dhat, hotpath-rs |  |
 | `arrangement-indexing` | differential-dataflow |  |
 | `async-native` | quinn, hyper, ntex, plumbrs, orion, redistill |  |
-| `automata-compilation` | regex, aho-corasick, alyze, wordchipper |  |
+| `automata-compilation` | regex, aho-corasick, alyze, wordchipper, byteseek |  |
 | `backend-trait` | candle, burn |  |
 | `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill |  |
 | `bitmap-index` | roaring-rs, fast-grep-rust |  |
@@ -66,7 +66,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `kernel-fusion` | burn, NumKong |  |
 | `kernel-matrix-in-ci` | uringscope |  |
 | `lock-free` | crossbeam, zero-pool, rust-tango, ForkUnion, emdb |  |
-| `lock-free-parallel-walk` | ripgrep, ffind |  |
+| `lock-free-parallel-walk` | ripgrep, ffind, byteseek |  |
 | `lsm` | fjall, SlateDB, SurrealKV, cesiumdb |  |
 | `lsm-plus-btree` | sled, mace |  |
 | [`memory-bounded-streaming`](decisions/004-memory-bounded-streaming.md) | paramo1d |  |
@@ -82,7 +82,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `perf-integration` | cargo-flamegraph |  |
 | `pgo` | cargo-pgo |  |
 | `poseidon2-gf2` | paramo1d |  |
-| `prefilter` | regex |  |
+| `prefilter` | regex, byteseek |  |
 | `prefix-keys` | bbtree, radixox |  |
 | [`proof-carrying-performance`](decisions/003-proof-carrying-performance.md) | verus |  |
 | `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango |  |
