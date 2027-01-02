@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "looma",
+      "url": "https://github.com/gsoultan/looma",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "zero-allocation data-parallel runtime for Rust (parallel iterators, loops, reductions, `join`) with a rayon-like API, no dependencies, and a dispatch cost of one atomic increment per call",
+      "blazing": "criterion medians vs rayon 1.12, both on a default global pool of 4 threads (4-core Intel Xeon @ 2.1 GHz cloud VM, Rust 1.100, methodology and repro in [BENCHMARKS.md](https://github.com/gsoultan/looma/blob/main/BENCHMARKS.md)): sum 1k u64 4.35 µs vs 38.5 µs (8.9x), sum 100k 5.67 vs 34.3 µs (6.0x), map 1k f32 6.08 vs 37.1 µs (6.1x), batch of 64 tasks 27.2 vs 78.7 µs (2.9x) with 0 heap allocations vs rayon's 64, and 13.7 vs 94.6 µs CPU per small sum; honest ties on memory-bound loops, recursive join and tokei, rayon ahead on one M5 Pro join case; rerun with `cargo bench --bench vs_rayon`.",
+      "arch": ["work-stealing", "lock-free", "data-parallel", "cache-conscious-layout"]
     }
   ]
 }
