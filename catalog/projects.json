@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "hfast",
+      "url": "https://github.com/hatoo/hfast",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "a deliberately minimal Rust HTTP/1.1/2/3 server that answers every request with `Hello, World!`, built as a measurement floor for load generators by the author of oha",
+      "blazing": "on 16 cores of a Ryzen 9 3950X driven by shb, 1,697,440 rps at 8.95 µs server CPU per request vs nginx at 16.54 µs (1.85× cheaper) and HTTP/3 at 0.88 µs vs nginx 6.05 µs (6.9× cheaper), within 6% of the TechEmpower plaintext leader faf; the README itself flags the 32.8M-rps HTTP/2 figure as the load generator's ceiling, not the server's ([methodology](https://github.com/hatoo/hfast/blob/master/benchmarks/throughput-optimization.md)).",
+      "arch": ["io-uring", "thread-per-core", "batching", "zero-copy"]
     }
   ]
 }
