@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "oxtel",
+      "url": "https://github.com/agentstatelabs/oxtel",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "OpenTelemetry-compatible telemetry for Rust that turns spans and metrics you already write with `tracing`/`metrics` into OTLP, Prometheus and JSON logs, no second API or bridge",
+      "blazing": "contended counter 0.4–0.6 ns vs 20–65 ns against opentelemetry_sdk 0.33, up to 162× vs metrics-exporter-prometheus 0.18 at 64 threads; span with 3 fields 258 ns vs 671 ns against tracing-opentelemetry 0.34; OTLP burst 889k vs 354k spans/s at 2.5× less CPU per span ([methodology](https://oxtel.agentstatelabs.com/reference/compare/)).",
+      "arch": ["sharding", "cache-conscious-layout", "batching"]
     }
   ]
 }
