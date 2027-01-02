@@ -30,7 +30,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `const-generics` | nalgebra |  |
 | `copy-on-write` | redb |  |
 | [`cost-model-driven`](decisions/001-cost-model-driven.md) | bbtree |  |
-| `data-parallel` | differential-dataflow, flashraw, gitoxide, oxc, mzstd, molar, wordchipper, gzippy, flock, ForkUnion |  |
+| `data-parallel` | differential-dataflow, flashraw, gitoxide, oxc, mzstd, molar, wordchipper, gzippy, flock, ForkUnion, klaw |  |
 | `datalog` | cozo |  |
 | `declarative-dsl` | slint |  |
 | `density-dependent` | roaring-rs |  |
@@ -57,7 +57,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `incremental-view-maintenance` | differential-dataflow, eg-strider |  |
 | `inline-keys` | bbtree |  |
 | `inline-storage` | smallvec |  |
-| `invariants-as-tests` | nachalnik |  |
+| `invariants-as-tests` | nachalnik, klaw |  |
 | `inverted-index` | tantivy, fast-grep-rust |  |
 | `io-driver` | tokio |  |
 | `io-uring` | glommio, monoio, io-uring, statico, plumbrs, apache/iggy, radixox, spargio |  |
@@ -99,7 +99,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `sharding` | dashmap, glommio, apache/iggy, spargio, emdb, redistill |  |
 | `shuttle-in-ci` | bbtree |  |
 | `simd` | ripgrep, memchr, regex, hashbrown, blake3, xxhash-rust, crc32fast, bbtree, aho-corasick, sonic-rs, simd-json, polars, faer, nalgebra, rapier, pulp, flashraw, mzstd, fast-grep-rust, ffind, NumKong, flock |  |
-| [`skills-in-repo`](decisions/005-skills-in-repo.md) | uringscope SKILL.md |  |
+| [`skills-in-repo`](decisions/005-skills-in-repo.md) | uringscope SKILL.md, klaw |  |
 | `sparql-engine` | oxigraph |  |
 | `speculative-parallel-decode` | flashraw |  |
 | `statistical-rigor` | hyperfine, criterion, solar |  |
