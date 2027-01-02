@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "minlz-rs",
+      "url": "https://github.com/minio/minlz-rs",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "Rust implementation of MinIO's MinLZ, an LZ77-style block and stream compressor (ten compression levels, dictionaries, a random-access stream index, zero dependencies), with Huffman-coded SIMD blocks decoded via runtime-dispatched AVX-512/AVX2/NEON and a multi-threaded stream writer",
+      "blazing": "author benchmark, geomean over the 11-file Snappy corpus (Ryzen 9 9950X, Windows 11, best of 3, each codec through its streaming API, [methodology](https://github.com/minio/minlz-rs#performance)): SIMD xfast encodes 1,257 MB/s at 3.07x ratio vs snappy 1,007 MB/s at 2.17x and decodes 9,725 MB/s vs snappy 3,007 and lz4_flex 1,583; on five 1 GiB real-world files SIMD levels get within 4% of zstd-1's ratio at 1.5x its encode and 3.4x its decode speed, 32-thread decode sustains ~25-29 GB/s, and a Rust-vs-Go comparison in one process lands 0.92-1.34x Go; caveats published in-tree: Snappy-set per-file decode swings 2-4x between runs (geomeans ±17%), multi-threaded rows ±15%.",
+      "arch": ["simd", "runtime-dispatch", "data-parallel", "pure-rust-port"]
     }
   ]
 }
