@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "fastripgrep",
+      "url": "https://github.com/qhkm/fastripgrep",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "code-search CLI (`frg`) that builds a sparse n-gram inverted index of a repo and pre-filters 9,000 files down to ~5 candidates before verifying them with the regex engine, in the style of Cursor's fast regex search",
+      "blazing": "[author's table](https://docs.rs/crate/fastripgrep/latest) on a 9,000-file corpus, warm cache, output to /dev/null: 10ms vs 53ms selective vs ripgrep (5.3x), 4.2x alternation, 2.7x wildcard, 1.06x anchored worst case, wins all 8 pattern types with claimed 100% match-count parity; costs disclosed: ~23s one-time index build, ~5 files read per query.",
+      "arch": ["inverted-index", "prefilter", "work-stealing"]
     }
   ]
 }
