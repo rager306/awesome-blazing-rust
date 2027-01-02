@@ -40,7 +40,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `embedded-first` | slint |  |
 | `epoch-reclamation` | crossbeam |  |
 | `extensible` | datafusion, vortex |  |
-| `feature-gated-safety` | lz4_flex |  |
+| `feature-gated-safety` | lz4_flex, misa77 |  |
 | [`findings-as-verdicts`](decisions/002-findings-as-verdicts.md) | uringscope, uringscope SKILL.md |  |
 | `finite-fields` | arkworks, flock |  |
 | `finite-state-transducer` | fst |  |
@@ -74,7 +74,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `miri-in-ci` | miri |  |
 | `multi-core-hash` | blake3 |  |
 | `no-python` | candle |  |
-| `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango |  |
+| `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango, misa77 |  |
 | `object-storage` | SlateDB |  |
 | `own-renderer` | zed |  |
 | `parallel-algos` | rustworkx, graphrs, sparx |  |
@@ -85,7 +85,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `prefilter` | regex |  |
 | `prefix-keys` | bbtree, radixox |  |
 | [`proof-carrying-performance`](decisions/003-proof-carrying-performance.md) | verus |  |
-| `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango |  |
+| `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango, misa77 |  |
 | `python-bridge` | rustworkx, molar |  |
 | `quality-vs-speed` | qdrant, foldhash, pgvectorscale |  |
 | `quantization` | qdrant, pgvectorscale |  |
@@ -94,11 +94,11 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `read-optimized` | papaya |  |
 | `recursive-proofs` | paramo1d, flock |  |
 | `relative-pointers` | rkyv |  |
-| `runtime-dispatch` | faer, pulp, NumKong |  |
+| `runtime-dispatch` | faer, pulp, NumKong, misa77 |  |
 | `sandboxing` | wasmtime, nachalnik |  |
 | `sharding` | dashmap, glommio, apache/iggy, spargio, emdb, redistill |  |
 | `shuttle-in-ci` | bbtree |  |
-| `simd` | ripgrep, memchr, regex, hashbrown, blake3, xxhash-rust, crc32fast, bbtree, aho-corasick, sonic-rs, simd-json, polars, faer, nalgebra, rapier, pulp, flashraw, mzstd, fast-grep-rust, ffind, NumKong, flock |  |
+| `simd` | ripgrep, memchr, regex, hashbrown, blake3, xxhash-rust, crc32fast, bbtree, aho-corasick, sonic-rs, simd-json, polars, faer, nalgebra, rapier, pulp, flashraw, mzstd, fast-grep-rust, ffind, NumKong, flock, misa77 |  |
 | [`skills-in-repo`](decisions/005-skills-in-repo.md) | uringscope SKILL.md |  |
 | `sparql-engine` | oxigraph |  |
 | `speculative-parallel-decode` | flashraw |  |
