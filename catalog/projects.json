@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "crossync",
+      "url": "https://github.com/sh1zen/crossync",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "concurrent vector/array/ring-buffer/hash-map, MPMC channel and RwLock/barrier primitives built around cloneable atomic handles",
+      "blazing": "[benchmarks](https://github.com/sh1zen/crossync/blob/main/docs/benchmarks.md): AtomicHashMap insert 10.07 ns vs DashMap 22.14 ns, Barrier wait 205 vs std 783 ns, unbounded MPMC channel new 41 vs crossbeam 83 ns, AtomicVec pop 0.81 vs Mutex<VecDeque> 13 ns, contended write handoff p99 0.05 vs std RwLock 7.72 µs (i9-11900H, Windows, invariant TSC) — the same suite also logs 91 losing rows, e.g. raw AtomicUsize load 0.39 vs its 6.43 ns.",
+      "arch": ["lock-free", "sharding", "statistical-rigor"]
     }
   ]
 }
