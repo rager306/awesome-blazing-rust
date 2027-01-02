@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "tako",
+      "url": "https://github.com/rust-dd/tako",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "multi-transport Rust web framework (HTTP/1.1/2/3, WebSocket, SSE, gRPC, TCP/UDP) on Tokio or Compio with an opt-in thread-per-core server",
+      "blazing": "median of five 15 s wrk runs on 24 vCPU EPYC 9655P (Oct 2026): 1,842,063 requests/s loopback vs Actix Web 1,786,640, +17% pipelined x16 (15.0M vs 12.8M), +24% vs Axum server-bound; methodology and repro steps in [benchmarks doc](https://raw.githubusercontent.com/rust-dd/tako/main/website/content/docs/v3/benchmarks.mdx).",
+      "arch": ["thread-per-core", "async-native"]
     }
   ]
 }
