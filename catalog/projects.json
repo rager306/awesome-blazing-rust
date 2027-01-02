@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "frp-rs",
+      "url": "https://github.com/viogus/frp-rs",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "wire-compatible Rust rewrite of the Go frp fast reverse proxy (both client and server) with WebSocket, QUIC and KCP transports",
+      "blazing": "interleaved head-to-head against the official Go frp v0.72.0 release on one 4-vCPU VM, 3/3 interleaved wins on all ten transport rows: 769.1 vs 460.1 MiB/s (+67%) on the default tcpMux+TLS path at 38% less CPU per MiB, 2,922.6 vs 1,841.4 MiB/s plain TCP, 2.2-2.5x lower peak memory and 2.4x smaller binaries; limits stated (co-located loopback favors CPU-efficiency wins) ([methodology and caveats](https://github.com/viogus/frp-rs#performance)).",
+      "arch": ["zero-copy", "batching", "simd", "pure-rust-port"]
     }
   ]
 }
