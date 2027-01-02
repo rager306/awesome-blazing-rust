@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "lanebag",
+      "url": "https://github.com/leonardogiovannoni/lanebag",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "lock-free multi-producer, single-consumer channel where each producer thread owns a private SPSC ring buffer (a lane) and the consumer drains all lanes in one call, so enqueues never contend on a shared cache line",
+      "blazing": "Criterion fan-in, 400k u64 items, 1 consumer, Ryzen AI 9 HX 370: 542.6M items/s at 4 producers vs 23.1M for crossbeam bounded (~23x), ~40x the best shared queue at 8 producers, batch API 1.14G items/s, ~3.3 ns/item uncontended vs 20-49 ns; author names the caveats - one machine, busy-spinning is flume's worst case, no cross-producer FIFO ([benchmark table](https://github.com/leonardogiovannoni/lanebag#benchmarks)).",
+      "arch": ["lock-free", "sharding", "batching"]
     }
   ]
 }
