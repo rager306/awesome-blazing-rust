@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "TideGraph",
+      "url": "https://github.com/xy200303/TideGraph",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "all-scale graph analytics engine: one `Graph` type ingesting CSV/PostgreSQL/GraphAr/Arrow into 64-byte-aligned CSR, 37 operators (PageRank, Leiden, MST, ERGM, exact PPJoin Jaccard) over CPU-SIMD, wgpu/CUDA GPU and Arrow-Flight worker-mesh backends, callable from Rust/Python/Go/C++",
+      "blazing": "author-run on one named machine (Ryzen 8C/16T Zen 4 AVX-512, Radeon 780M via wgpu, 48 GB DDR5, rustc 1.98 --release): 20K-node/200M-pair power-law Jaccard 85.5 ms vs SciPy `B@B.T` 16,157 ms (188.9×, 2,485× less peak RAM, 1.22 MB vs 3.03 GB) and PageRank 11.9 ms vs C igraph 212 ms (17.8×) ([benchmark report PDF](https://github.com/xy200303/TideGraph/blob/main/docs/benchmarks/tidegraph_benchmark_report.pdf), committed, 2.01 MB).",
+      "arch": ["simd", "kernel-fusion", "backend-trait", "memory-bounded-streaming"]
     }
   ]
 }
