@@ -1208,6 +1208,16 @@
       "description": "Redis-compatible in-memory key-value store in Rust (Tokio + sharded DashMap, RESP, optional RDB/AOF persistence)",
       "blazing": "self-run memtier_benchmark on one AWS c7i.16xlarge (64 cores): 9.07M ops/s at 160 connections, pipeline 30, 256B values, 1:1 SET:GET vs DragonflyDB 5.43M (1.7x) and Redis 7.0 2.03M (4.5x), p50 0.479ms vs Redis 2.383ms ([methodology](https://github.com/redistill-io/redistill/blob/main/docs/BENCHMARKS.md), raw memtier output checked into the repo).",
       "arch": ["async-native", "sharding", "batching"]
+    },
+    {
+      "name": "moduletto",
+      "url": "https://github.com/crabnebula-dev/moduletto",
+      "section": "Candidates",
+      "type": "measured",
+      "measured_by": "author",
+      "description": "pure-Rust post-quantum crypto library: ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205) on its own modular arithmetic + NTT, NIST ACVP vectors in CI",
+      "blazing": "standalone ML-KEM-512 prototype (not the hardened public API) 13.7–14.1 µs/session vs LibOQS 0.16.0 at 16.19 µs (~1.18×) — same machine (Apple M5), same session, same 10,000-iteration method, both passing the same NIST ACVP vectors ([BENCHMARKS.md](https://github.com/crabnebula-dev/moduletto/blob/main/BENCHMARKS.md)); hardened public API alone: ML-KEM sessions 22.0/34.8/49.1 µs at 512/768/1024, Criterion medians ±1%, no cross-library comparison run.",
+      "arch": ["simd", "branchless", "pure-rust-port"]
     }
   ]
 }
