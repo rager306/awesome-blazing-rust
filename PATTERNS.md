@@ -61,7 +61,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `inverted-index` | tantivy, fast-grep-rust |  |
 | `io-driver` | tokio |  |
 | `io-uring` | glommio, monoio, io-uring, statico, plumbrs, apache/iggy, radixox, spargio |  |
-| `jit` | wasmtime, blaze |  |
+| `jit` | wasmtime, blaze, tlx |  |
 | `join-split` | rayon |  |
 | `kernel-fusion` | burn, NumKong |  |
 | `kernel-matrix-in-ci` | uringscope |  |
@@ -77,14 +77,14 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `no-std-friendly` | arkworks, mzstd, wordchipper, rust-tango |  |
 | `object-storage` | SlateDB |  |
 | `own-renderer` | zed |  |
-| `parallel-algos` | rustworkx, graphrs, sparx |  |
+| `parallel-algos` | rustworkx, graphrs, sparx, tlx |  |
 | `partitioned` | fjall |  |
 | `perf-integration` | cargo-flamegraph |  |
 | `pgo` | cargo-pgo |  |
 | `poseidon2-gf2` | paramo1d |  |
 | `prefilter` | regex |  |
 | `prefix-keys` | bbtree, radixox |  |
-| [`proof-carrying-performance`](decisions/003-proof-carrying-performance.md) | verus |  |
+| [`proof-carrying-performance`](decisions/003-proof-carrying-performance.md) | verus, tlx |  |
 | `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango |  |
 | `python-bridge` | rustworkx, molar |  |
 | `quality-vs-speed` | qdrant, foldhash, pgvectorscale |  |
