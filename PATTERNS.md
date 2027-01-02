@@ -8,7 +8,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `alloc-tracking` | divan, dhat, hotpath-rs |  |
 | `arrangement-indexing` | differential-dataflow |  |
 | `async-native` | quinn, hyper, ntex, plumbrs, orion, redistill |  |
-| `automata-compilation` | regex, aho-corasick, alyze, wordchipper |  |
+| `automata-compilation` | regex, aho-corasick, alyze, wordchipper, dredge |  |
 | `backend-trait` | candle, burn |  |
 | `batching` | io-uring, SurrealKV, apache/iggy, lionturtle, emdb, redistill |  |
 | `bitmap-index` | roaring-rs, fast-grep-rust |  |
@@ -82,10 +82,10 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `perf-integration` | cargo-flamegraph |  |
 | `pgo` | cargo-pgo |  |
 | `poseidon2-gf2` | paramo1d |  |
-| `prefilter` | regex |  |
+| `prefilter` | regex, dredge |  |
 | `prefix-keys` | bbtree, radixox |  |
 | [`proof-carrying-performance`](decisions/003-proof-carrying-performance.md) | verus |  |
-| `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango |  |
+| `pure-rust-port` | lz4_flex, gitoxide, jaq, mzstd, solar, rust-tango, dredge |  |
 | `python-bridge` | rustworkx, molar |  |
 | `quality-vs-speed` | qdrant, foldhash, pgvectorscale |  |
 | `quantization` | qdrant, pgvectorscale |  |
@@ -98,7 +98,7 @@ The second axis of this list: **how** the speed is achieved. Patterns with a lin
 | `sandboxing` | wasmtime, nachalnik |  |
 | `sharding` | dashmap, glommio, apache/iggy, spargio, emdb, redistill |  |
 | `shuttle-in-ci` | bbtree |  |
-| `simd` | ripgrep, memchr, regex, hashbrown, blake3, xxhash-rust, crc32fast, bbtree, aho-corasick, sonic-rs, simd-json, polars, faer, nalgebra, rapier, pulp, flashraw, mzstd, fast-grep-rust, ffind, NumKong, flock |  |
+| `simd` | ripgrep, memchr, regex, hashbrown, blake3, xxhash-rust, crc32fast, bbtree, aho-corasick, sonic-rs, simd-json, polars, faer, nalgebra, rapier, pulp, flashraw, mzstd, fast-grep-rust, ffind, NumKong, flock, dredge |  |
 | [`skills-in-repo`](decisions/005-skills-in-repo.md) | uringscope SKILL.md |  |
 | `sparql-engine` | oxigraph |  |
 | `speculative-parallel-decode` | flashraw |  |
